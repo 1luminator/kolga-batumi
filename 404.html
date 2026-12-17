@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>404 · Kolga</title>
+  <style>
+    @font-face{font-family:'Noto Sans';src:url(assets/locale-fonts/noto-sans-latin-cyrillic.woff2) format('woff2');font-weight:400 800;font-display:swap}
+    *{box-sizing:border-box}body{margin:0;min-height:100svh;display:grid;place-items:center;background:#f6efe6;color:#3d0012;font:16px/1.5 'Noto Sans',sans-serif;padding:16px}
+    main{background:#6e1423;color:#fff8ea;border-radius:28px;padding:clamp(32px,8vw,96px);text-align:center;width:min(680px,100%)}
+    h1{font-size:clamp(36px,8vw,64px);line-height:1.1;margin:0 0 14px}
+    a{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;margin-top:12px;border-radius:999px;background:#f2d36b;color:#3d0012;text-decoration:none;font-weight:700;transition:transform 450ms cubic-bezier(.22,1,.36,1)}
+    a:hover{transform:translateY(-3px)}a:focus-visible{outline:2px solid #f2d36b;outline-offset:3px}
+    @media(prefers-reduced-motion:reduce){a{transition:none}a:hover{transform:none}}
+  </style>
+</head>
+<body><main><h1>Page not found</h1><p>404 · Kolga</p><a href="./">Back to Kolga</a></main>
+<script>
+  const slug = location.pathname.split('/')[1];
+  if (location.hostname.endsWith('.github.io') && slug) {
+    document.querySelector('a').href = '/' + slug + '/';
+  } else if (location.protocol !== 'file:') {
+    document.querySelector('a').href = '/';
+  }
+</script>
+</body>
+</html>

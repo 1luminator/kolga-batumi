@@ -1,0 +1,1418 @@
+<!doctype html>
+<html lang="en" data-winter="on">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kolga · Café in Old Batumi</title>
+<meta name="description" content="Coffee, pastry and fairy lights in Old Batumi.">
+<meta http-equiv="Content-Security-Policy" content="connect-src 'none'; form-action 'none'; base-uri 'none'">
+<link rel="alternate" hreflang="en" href="?lang=en">
+<link rel="alternate" hreflang="ru" href="?lang=ru">
+<link rel="alternate" hreflang="ka" href="?lang=ka">
+<link rel="alternate" hreflang="x-default" href="?lang=en">
+<meta property="og:title" content="Kolga · Café in Old Batumi">
+<meta property="og:description" content="Coffee, pastry and fairy lights in Old Batumi.">
+<meta property="og:image" content="assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="apple-touch-icon" href="assets/favicon-180.png">
+<link rel="preload" href="assets/locale-fonts/noto-sans-latin-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" type="image/avif" imagesrcset="assets/clone-v2/r4/hero-640.avif 640w, assets/clone-v2/r4/hero-960.avif 960w, assets/clone-v2/r4/hero-1456.avif 1456w" imagesizes="100vw" fetchpriority="high">
+<style>
+:root{
+  --cream:#F6EFE6; --cherry:#6E1423; --wine:#3D0012; --wine-2:#500018; --butter:#F2D36B; --paper:#FCFAF5; --dish-bg:#F0ECE0; --ink:#2B0A0F;
+  --type-family:'Noto Sans',sans-serif;
+  --type-section:clamp(30px,4vw,52px);
+  --type-subheading:clamp(18px,2vw,24px);
+  --action-width:224px;
+  --action-height:48px;
+  --gap:16px;
+  --sec:128px; --x:68px; --r:18px; --r-hero:28px; --inset:20px;
+  --h1:60px; --h2:72px; --h2-xl:96px;
+}
+@media (max-width:1024px){:root{--sec:96px;--x:40px}}
+@media (max-width:680px){
+  :root{--sec:72px;--x:22px;--inset:10px;--r-hero:22px;--h1:clamp(24px,7.6vw,34px);--h2:38px;--h2-xl:48px}
+    }
+*,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none !important}
+html{-webkit-text-size-adjust:100%}
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto !important}
+body{margin:0;background:var(--cream);color:var(--cherry);font:400 16px/1.5 var(--type-family);overflow-x:clip}
+h1,h2,h3,p,figure,ul,fieldset,dl,dd{margin:0;padding:0}
+ul{list-style:none} fieldset{border:0;min-width:0} img{display:block;max-width:100%} a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+h1,h2,h3{font-weight:700;text-wrap:balance;overflow-wrap:break-word}
+:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.out{display:block;font-weight:400;-webkit-text-fill-color:transparent;-webkit-text-stroke:1.5px currentColor}
+.kicker{display:flex;align-items:center;justify-content:center;gap:14px;font:500 11px/1.5 var(--type-family);letter-spacing:.22em;text-transform:uppercase;opacity:.8}
+.kicker::before,.kicker::after{content:"";width:28px;height:1px;background:currentColor;opacity:.5}
+.pill{display:inline-flex;align-items:center;gap:12px;min-height:47px;padding:12px 28px;border-radius:999px;background:var(--butter);color:var(--wine);font:400 12.5px/1.4 var(--type-family);letter-spacing:.1em;text-transform:uppercase;border:0;cursor:pointer}
+
+
+.hero{position:relative;padding:var(--inset);min-height:100svh;display:flex}
+.hero-card{position:relative;flex:1;display:flex;flex-direction:column;justify-content:space-between;border-radius:var(--r-hero);overflow:hidden;isolation:isolate;background:var(--wine);color:var(--cream);padding:24px calc(var(--x) - var(--inset)) 48px}
+.hero-bg{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover}
+.hero-card::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,rgb(61 0 18 / .84) 0%,rgb(61 0 18 / .5) 42%,rgb(61 0 18 / .06) 72%,rgb(61 0 18 / .3) 100%),linear-gradient(to right top,rgb(45 0 12 / .6) 0%,transparent 58%)}
+.hero-top{display:flex;align-items:center;gap:14px}
+.burger{flex-shrink:0;width:44px;height:44px;border-radius:999px;border:0;background:transparent;display:grid;place-items:center;cursor:pointer}
+.logo{display:flex;align-items:center;gap:8px;min-height:44px;font:700 27px/1 var(--type-family);letter-spacing:.01em;text-transform:uppercase}
+.logo svg{width:44px;height:auto}
+.langs{margin-left:auto;display:flex;gap:2px;padding:3px;border-radius:999px;border:1px solid rgb(246 239 230 / .25);background:rgb(61 0 18 / .35)}
+.lang{min-width:44px;height:44px;border-radius:999px;border:0;background:transparent;cursor:pointer;font:500 11px/1 var(--type-family);letter-spacing:.14em;color:inherit}
+.drawer{position:absolute;z-index:5;left:calc(var(--inset) + 16px);top:calc(var(--inset) + 76px);display:grid;gap:4px;padding:14px;min-width:220px;border-radius:var(--r);background:var(--cream);color:var(--cherry)}
+.drawer a{display:flex;align-items:center;min-height:48px;padding:0 14px;border-radius:999px;font:400 14px/1.3 var(--type-family);letter-spacing:.1em;text-transform:uppercase}
+.drawer a:hover{background:rgb(110 20 35 / .08)}
+.hero-copy{max-width:800px;margin-top:80px}
+.hero h1{font:400 var(--h1)/1.2 var(--type-family);text-transform:uppercase}
+.hero h1 b{display:block;font-weight:700}
+.hero-sub{margin-top:18px;max-width:540px;font-size:16.8px;line-height:1.5;color:rgb(246 239 230 / .86)}
+.hero-act{margin-top:32px;display:flex;align-items:center;flex-wrap:wrap;gap:16px 40px}
+.hero-link{display:inline-flex;align-items:center;min-height:44px;font:500 11px/1.5 var(--type-family);letter-spacing:.22em;text-transform:uppercase;text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px}
+.spin{position:absolute;right:56px;bottom:56px;width:112px;height:112px;animation:spin 18s linear infinite;animation-play-state:paused;pointer-events:none}
+.spin text{font:500 9.5px var(--type-family);letter-spacing:.28em;fill:currentColor}
+.spin.live,html[data-winter=off] .spin{animation-play-state:running}
+@keyframes spin{to{transform:rotate(360deg)}}
+/* 2. WHY: Cartwheel */
+.why{padding:var(--sec) var(--x);text-align:center;color:var(--ink)}
+.why-mark{width:54px;margin:0 auto 26px;color:var(--cherry)}
+.why h2{font:700 46px/1.1 var(--type-family);text-transform:uppercase;color:var(--cherry)}
+.why-p{margin:16px auto 0;max-width:600px;font-size:21px;line-height:1.3;color:rgb(43 10 15 / .66)}
+.why-btn{display:inline-flex;align-items:center;min-height:44px;margin-top:26px;padding:10px 22px;border-radius:10px;border:1px solid rgb(43 10 15 / .55);font:400 13px/1.2 var(--type-family);letter-spacing:.02em}
+.grid4{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:repeat(3,minmax(0,1fr));gap:var(--gap);max-width:1200px;height:min(820px,62vw);margin:56px auto 0}
+.grid4 img{width:100%;height:100%;min-height:0;object-fit:cover;border-radius:var(--r)}
+.grid4 img:first-child{grid-row:1/-1}
+@media (max-width:680px){.why h2{font-size:28px}.why-p{font-size:18px}.grid4{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:auto auto;height:auto;gap:10px;margin-top:36px}.grid4 img{aspect-ratio:3/4;height:auto;border-radius:12px}.grid4 img:first-child{grid-row:auto;grid-column:1/-1;aspect-ratio:4/5}}
+
+
+.dishes{position:relative;background:var(--dish-bg);color:var(--ink);padding:calc(var(--sec) + 8px) var(--x)}
+.dishes::before,.dishes::after{content:"";position:absolute;left:0;right:0;height:36px;background:var(--cream);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 36'%3E%3Cpath d='M0 0H240V14C180 14 180 34 120 34S60 14 0 14Z'/%3E%3C/svg%3E") 0 0/240px 36px repeat-x;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 36'%3E%3Cpath d='M0 0H240V14C180 14 180 34 120 34S60 14 0 14Z'/%3E%3C/svg%3E") 0 0/240px 36px repeat-x}
+.dishes::before{top:0}
+.dishes::after{bottom:0;background:var(--paper);transform:scaleY(-1)}
+.dishes-head{text-align:center;margin-bottom:56px}
+.dishes-head .orn{letter-spacing:.3em;font-size:12px;margin-bottom:28px;opacity:.6}
+.dishes-head .dk{font:400 17px/1.4 var(--type-family);letter-spacing:.04em;opacity:.75}
+.dishes-head h2{margin-top:8px;font:700 46px/1.1 var(--type-family);color:var(--cherry);letter-spacing:.01em;text-transform:uppercase}
+.dish-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:var(--gap);max-width:1360px;margin:0 auto}
+.dish{position:relative;overflow:hidden;border-radius:var(--r);background:var(--wine);grid-column:span 4;aspect-ratio:1}
+.dish:nth-child(1){grid-column:span 8;grid-row:span 2;aspect-ratio:auto}
+.dish img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.22,1,.36,1)}
+@media (hover:hover){.dish:hover img{transform:scale(1.04)}}
+.plaque{position:absolute;left:7%;right:7%;bottom:7%;background:var(--dish-bg);border-radius:10px;padding:5px;box-shadow:0 1px 0 rgb(0 0 0 / .25)}
+.plaque>div{border:1px solid var(--ink);outline:1px solid var(--ink);outline-offset:2px;margin:2px;padding:14px 8px 12px;text-align:center}
+.plaque h3{font:400 19px/1.2 var(--type-family);letter-spacing:.12em;text-transform:uppercase}
+.plaque p{margin-top:6px;font:400 13.5px/1.3 var(--type-family)}
+.dish:nth-child(1) .plaque{left:auto;right:5%;bottom:5%;width:min(440px,70%)}
+.dish:nth-child(1) .plaque h3{font-size:26px}
+.dish:nth-child(1) .plaque p{font-size:16px}
+@media (max-width:1024px){
+  .dish{grid-column:span 6}
+  .dish:nth-child(1){grid-column:span 12;grid-row:auto;aspect-ratio:4/3}
+  .dish:nth-child(6){grid-column:span 12;aspect-ratio:2/1}
+}
+@media (max-width:680px){
+  .dish-grid{gap:12px}
+  .dishes-head h2{font-size:28px;letter-spacing:.06em}
+  .dish,.dish:nth-child(1),.dish:nth-child(6){grid-column:span 12;aspect-ratio:1}
+  .dish:nth-child(1) .plaque{left:7%;right:7%;bottom:7%;width:auto}
+}
+
+
+.menu{background:var(--paper);padding:var(--sec) var(--x);color:var(--cherry)}
+.menu-in{max-width:980px;margin:0 auto}
+.lpb{border:2px solid rgb(110 20 35 / .14);border-radius:16px;padding:8px}
+.lpb + .lpb{margin-top:10px}
+.lpb-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;border:2px solid rgb(110 20 35 / .1);border-radius:10px;padding:6px 10px 6px 22px;min-height:64px}
+.lpb-bar .logo{font-size:24px}
+.lpb-bar a.order{display:flex;align-items:center;min-height:44px;padding:0 18px;border-radius:6px;background:var(--cherry);color:var(--paper);font:700 13px/1.2 var(--type-family);letter-spacing:.06em;text-transform:uppercase}
+.menu-h{font:700 clamp(64px,15vw,184px)/.9 var(--type-family);text-align:center;text-transform:uppercase;padding:34px 0 16px;letter-spacing:.01em}
+.cat{border:2px solid rgb(110 20 35 / .14);border-radius:8px;margin-top:8px;overflow:hidden}
+.cat summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:61px;padding:10px 20px;cursor:pointer;font:400 21px/1.1 var(--type-family);letter-spacing:.1em;text-transform:uppercase}
+.cat summary::-webkit-details-marker{display:none}
+.cat summary i{font-style:normal;font-size:30px;line-height:1;opacity:.55;transition:transform .35s ease}
+.cat[open] summary i{transform:rotate(45deg)}
+.cat summary:hover{background:rgb(110 20 35 / .05)}
+.cec{margin:6px 14px 18px;background:#FDF9F5;color:#000;padding:46px 56px 38px;border:1px solid rgb(0 0 0 / .06)}
+.cec-title{text-align:center;font:400 34px/1.1 var(--type-family);text-transform:uppercase;color:transparent;-webkit-text-stroke:1.2px var(--cherry);margin-bottom:34px}
+.cec li{display:grid;grid-template-columns:1fr auto;gap:2px 24px;padding:9px 0;font:400 19px/1.28 var(--type-family)}
+.cec li b{font-weight:700}
+.cec li span{font-variant-numeric:tabular-nums;white-space:nowrap}
+.cec li small{grid-column:1;font:400 15px/1.3 var(--type-family);color:rgb(0 0 0 / .66)}
+.cec-note{margin-top:32px;text-align:center;font:italic 400 15px/1.35 var(--type-family);opacity:.8}
+@media (max-width:680px){.cec{margin:4px 4px 10px;padding:30px 20px}.cec li{font-size:18px}.cat summary{font-size:20px;letter-spacing:.08em;padding:10px 14px}.lpb-bar{padding-left:12px}.lpb{padding:6px}}
+
+/* 5. ROOM: TAB horizontal pinned strip */
+.room{position:relative;height:200vh;height:200svh;background:var(--cherry)}
+.room-pin{position:sticky;top:0;height:100vh;height:100svh;overflow:clip}
+.room-strip{display:flex;width:300%;height:100%;will-change:transform}
+.panel{width:33.3334%;height:100%;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:4vw;padding:6vh 7vw}
+.panel:nth-child(1){background:var(--cherry);color:var(--cream)}
+.panel:nth-child(2){background:var(--wine);color:var(--cream)}
+.panel:nth-child(3){background:#E9B95B;color:var(--wine)}
+.panel-txt{text-align:center;justify-self:center;max-width:460px}
+.panel h3{font:400 clamp(48px,5.6vw,84px)/1.02 var(--type-family);text-transform:uppercase}
+.panel h3 em{display:block;font-style:normal;color:transparent;-webkit-text-stroke:1.5px currentColor}
+.panel:nth-child(-n+2) h3 em{-webkit-text-stroke-color:var(--cream)}
+.panel:nth-child(3) h3 em{-webkit-text-stroke-color:var(--wine)}
+.panel h3 span{display:block;font-weight:700}
+.panel-oval{width:120px;aspect-ratio:3/4;margin:34px auto 0;border-radius:999px;background:var(--cream);display:grid;place-items:center}
+.panel-oval svg{width:78px;color:var(--cherry)}
+.panel-p{margin:30px auto 0;max-width:340px;font:400 20px/1.4 var(--type-family)}
+.panel-ph{justify-self:center;height:min(76vh,720px);aspect-ratio:2/3;max-width:100%;padding:12px;border:1.5px solid currentColor;border-radius:999px 999px 26px 26px}
+.panel-ph img{width:100%;height:100%;object-fit:cover;border-radius:999px 999px 16px 16px}
+@media (max-width:760px){
+  .panel{grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto;align-content:center;gap:18px;padding:5svh 24px}
+  .panel-ph{order:-1;height:38svh;aspect-ratio:4/5}
+  .panel h3{font-size:38px}
+    .panel-oval{display:none}
+  .panel-p{margin-top:12px;font-size:17px}
+}
+@media (prefers-reduced-motion:reduce){
+  .room{height:auto}
+  .room-pin{position:static;height:auto;overflow:visible}
+  .room-strip{display:block;width:auto;transform:none !important}
+  .panel{width:auto;height:auto;min-height:80svh}
+}
+
+
+.visit{background:#F5F0EA;color:#000}
+.bar{background:#DDD8D2;scroll-margin-top:0}
+.bar-toggle{display:flex;align-items:center;justify-content:center;width:100%;min-height:70px;border:0;background:transparent;cursor:pointer;font:400 19px/1.2 var(--type-family);letter-spacing:.08em;text-transform:uppercase;color:var(--cherry);gap:14px}
+.bar-body{max-width:1160px;margin:0 auto;padding:8px var(--x) 40px}
+.step{display:grid;grid-template-columns:1.05fr 1.35fr 1fr var(--action-width);gap:28px;align-items:end}
+.step[data-step="2"]{grid-template-columns:auto 1fr 1fr var(--action-width)}
+.f{display:grid;gap:10px;align-content:start}
+.f legend,.f>span{font:400 13px/1.3 var(--type-family);color:rgb(0 0 0 / .66);padding:0;margin-bottom:10px}
+.f>span{margin-bottom:0}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{position:relative;display:flex;align-items:center;justify-content:center;min-width:48px;min-height:44px;padding:8px 14px;border-radius:999px;border:1px solid rgb(0 0 0 / .55);font:400 15px/1.2 var(--type-family);cursor:pointer;font-variant-numeric:tabular-nums;transition:background-color .25s,color .25s}
+.chip input{position:absolute;inset:0;margin:0;opacity:0;cursor:pointer}
+.chip:has(input:checked){background:var(--cherry);border-color:var(--cherry);color:#fff}
+.chip:has(input:disabled){border-style:dashed;text-decoration:line-through;cursor:default}
+.chip:has(:focus-visible){outline:2px solid var(--cherry);outline-offset:2px}
+.input,.date{width:100%;min-width:0;min-height:48px;padding:0 16px;border-radius:999px;border:1px solid rgb(0 0 0 / .55);background:#F5F0EA;color:#000;font:400 16px/1.3 var(--type-family);-webkit-appearance:none;appearance:none}
+.input[aria-invalid=true]{border-color:#A01328;box-shadow:0 0 0 1px #A01328}
+.go{min-height:48px;padding:10px 26px;border-radius:999px;border:0;background:var(--cherry);color:#fff;font:400 16px/1.2 var(--type-family);cursor:pointer}
+.back{width:48px;height:48px;border-radius:999px;border:1px solid rgb(0 0 0 / .55);background:transparent;cursor:pointer;display:grid;place-items:center}
+.err{grid-column:1/-1;font:400 14px/1.4 var(--type-family);color:#8E1F31}
+.thanks{text-align:center;padding:12px 0;display:grid;gap:10px;justify-items:center}
+.thanks:focus{outline:none}
+.thanks h3{font:700 30px/1.15 var(--type-family);text-transform:uppercase}
+.thanks p{max-width:460px}
+.amps{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:15px;padding:15px;margin:48px 20px var(--sec);background:#E5DCCF;border-radius:30px}
+.amps img{width:100%;height:100%;max-height:720px;min-height:420px;object-fit:cover;border-radius:22px}
+.info{display:flex;flex-direction:column;justify-content:center;gap:28px;padding:36px clamp(24px,4vw,64px);background:#FBF7F0;border-radius:22px}
+.info-name{font:700 45px/1 var(--type-family);text-transform:uppercase;color:var(--cherry)}
+.info-p{font:400 24px/1.35 var(--type-family);max-width:520px}
+.info-pills{display:flex;gap:12px;flex-wrap:wrap}
+.info-pills a{display:flex;align-items:center;min-height:44px;padding:8px 24px;border-radius:999px;border:1px solid #8C8375;font:400 17px/1.2 var(--type-family)}
+.info-pills a:first-child{background:var(--cherry);border-color:var(--cherry);color:#fff}
+.info dl{display:grid}
+.info dl div{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:16px;padding:16px 0;border-bottom:1px solid #DDD8D2;font:400 16px/1.3 var(--type-family)}
+.info dt{color:rgb(0 0 0 / .64)}
+@media (max-width:860px){.amps{grid-template-columns:minmax(0,1fr);margin:28px 10px var(--sec);gap:10px;padding:10px}.amps img{min-height:0;height:300px}.info{padding:28px 20px}.info-name{font-size:36px}.info-p{font-size:20px}}
+
+@media (max-width:1180px){.step{grid-template-columns:1fr 1fr}.step[data-step="1"] .go{grid-column:1/-1}.step[data-step="2"]{grid-template-columns:minmax(0,1fr)}.back{justify-self:start}}
+@media (max-width:680px){.step{grid-template-columns:minmax(0,1fr);gap:22px}.bar-body{padding-bottom:32px}}
+.hero-card :focus-visible,.foot :focus-visible,.room :focus-visible{outline-color:var(--butter)}
+.lpb-bar .order:focus-visible,.info-pills a:focus-visible,.go:focus-visible{outline-color:var(--cherry)}
+
+
+.wave{display:block;width:100%;height:72px;background:#F5F0EA}
+.foot{position:relative;background:linear-gradient(rgb(99 0 30) 0%,var(--wine) 100%);color:var(--cream);padding:64px var(--x) 0;text-align:center}
+.foot h2{margin-top:26px;font:400 var(--h2)/1.1 var(--type-family);text-transform:uppercase}
+.foot h2 b{display:block;font-weight:700}
+.foot-cta{margin-top:36px}
+.foot-logo{display:flex;justify-content:center;padding:72px 0 56px}
+.foot-logo .logo{font-size:64px;flex-direction:column;gap:4px}
+.foot-logo .logo svg{width:120px}
+.legal{border-top:1px solid rgb(246 239 230 / .12);padding:20px 0 26px;font:500 13px/1.5 var(--type-family);color:rgb(246 239 230 / .82);text-align:center}
+
+
+.pill-top{margin-left:auto;min-height:44px;padding:10px 22px}
+@media (max-width:680px){.spin{display:none}.pill-top{display:none}}
+/* Winter mode: everything below is inert unless <html data-winter="on"> */
+.garland,.snow{display:none}
+html[data-winter=on] .garland{display:block;position:absolute;left:0;right:0;top:0;height:46px;pointer-events:none;z-index:0}
+html[data-winter=on] .garland svg{display:block;width:100%;height:100%;overflow:visible}
+.garland .wire{fill:none;stroke:rgb(246 239 230 / .5);stroke-width:1}
+.garland svg{position:absolute;inset:0}
+.garland .gold{fill:#FFD27A}
+.garland .cherry{fill:#E0384F}
+.garland .bulbs{will-change:opacity;animation:twinkle 2.3s ease-in-out infinite alternate paused}
+.garland .bulbs:nth-child(3){animation-duration:3.1s;animation-delay:-1.2s}
+.garland .bulbs:nth-child(4){animation-duration:2.7s;animation-delay:-2s}
+.garland.live .bulbs{animation-play-state:running}
+@keyframes twinkle{from{opacity:.5}to{opacity:1}}
+html[data-winter=on] .snow{display:block;position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
+.hero-top,.hero-copy{position:relative;z-index:1}
+.foot{padding-top:84px !important}
+.foot .kicker{position:relative}
+@media (prefers-reduced-motion:reduce){.spin,.garland .bulbs{animation:none}html[data-winter=on] .snow{display:none}.pill,.dish img{transition:none}}
+
+/* photo framing: every photo has its own crop, desktop and mobile */
+[data-ph-id="hero"]{object-fit:cover !important;object-position:50% 50% !important}
+[data-ph-id="dish-3"]{object-fit:cover !important;object-position:50% 0% !important}
+[data-ph-id="room-1"]{object-fit:cover !important;object-position:50% 75% !important}
+[data-ph-id="room-3"]{object-fit:cover !important;object-position:50% 60% !important}
+[data-ph-id="find"]{object-fit:cover !important;object-position:50% 30% !important}
+[data-ph-id="why-1"]{object-fit:cover !important;object-position:50% 30% !important}
+[data-ph-id="why-2"]{object-fit:cover !important;object-position:50% 46% !important}
+[data-ph-id="why-3"]{object-fit:cover !important;object-position:50% 55% !important}
+[data-ph-id="why-4"]{object-fit:cover !important;object-position:50% 27% !important}
+[data-ph-id="dish-1"]{object-fit:cover !important;object-position:50% 88% !important}
+[data-ph-id="dish-2"]{object-fit:cover !important;object-position:50% 96% !important}
+[data-ph-id="dish-4"]{object-fit:cover !important;object-position:50% 55% !important}
+[data-ph-id="dish-5"]{object-fit:cover !important;object-position:50% 82% !important}
+[data-ph-id="dish-6"]{object-fit:cover !important;object-position:50% 85% !important}
+[data-ph-id="room-2"]{object-fit:cover !important;object-position:50% 75% !important}
+@media (max-width:680px){
+[data-ph-id="hero"]{object-fit:cover !important;object-position:50% 50% !important}
+[data-ph-id="dish-3"]{object-fit:cover !important;object-position:50% 100% !important}
+[data-ph-id="room-1"]{object-fit:cover !important;object-position:50% 75% !important}
+[data-ph-id="room-3"]{object-fit:cover !important;object-position:50% 60% !important}
+[data-ph-id="find"]{object-fit:cover !important;object-position:50% 30% !important}
+[data-ph-id="why-1"]{object-fit:cover !important;object-position:50% 30% !important}
+[data-ph-id="why-2"]{object-fit:cover !important;object-position:50% 46% !important}
+[data-ph-id="why-3"]{object-fit:cover !important;object-position:50% 55% !important}
+[data-ph-id="why-4"]{object-fit:cover !important;object-position:50% 30% !important}
+[data-ph-id="dish-1"]{object-fit:cover !important;object-position:50% 98% !important}
+[data-ph-id="dish-2"]{object-fit:cover !important;object-position:50% 100% !important}
+[data-ph-id="dish-4"]{object-fit:cover !important;object-position:50% 72% !important}
+[data-ph-id="dish-5"]{object-fit:cover !important;object-position:50% 92% !important}
+[data-ph-id="dish-6"]{object-fit:cover !important;object-position:50% 84% !important}
+[data-ph-id="room-2"]{object-fit:cover !important;object-position:50% 75% !important}
+.grid4 img:first-child{aspect-ratio:1}
+.grid4 img:not(:first-child){aspect-ratio:1}
+.dish:nth-child(1){aspect-ratio:3/4}
+.dish:nth-child(1) .plaque{bottom:3%}
+.dish:nth-child(1) .plaque h3{font-size:19px}
+.dish:nth-child(1) .plaque p{font-size:13.5px}
+.dish:nth-child(1) .plaque>div{padding:9px 8px 8px}
+}
+@media (min-width:681px) and (max-width:1024px){
+.dish{grid-column:span 6;grid-row:auto;aspect-ratio:1}
+.dish:nth-child(1),.dish:nth-child(6){grid-column:span 12;grid-row:auto;aspect-ratio:1}
+.dish:nth-child(6) .plaque{left:auto;right:5%;bottom:5%;width:min(340px,70%)}
+}
+@media (min-width:761px) and (max-width:1100px){.panel-ph{height:auto;width:100%}}
+@media (min-width:681px) and (max-width:860px){.amps img{height:auto;aspect-ratio:4/3}}
+@media (max-width:1100px){
+.dish:nth-child(3) .plaque{bottom:3%}
+.dish:nth-child(3) .plaque>div{padding:9px 8px 8px}
+}
+@media (min-width:681px) and (max-width:1100px){[data-ph-id="dish-3"]{object-position:50% 100% !important}}
+@media (min-width:681px) and (max-width:1100px){[data-ph-id="dish-4"]{object-position:50% 70% !important}}
+
+/* gallery: dense 12-column mosaic, one big + seven smaller, same gap and radius */
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+picture{display:contents}
+picture source{display:none}
+@media (min-width:681px) and (max-width:900px){.g .plaque h3{font-size:10px;letter-spacing:.04em;padding:5px 4px 4px}}
+.foot{position:relative;isolation:isolate}
+.gal{background:var(--cream);color:var(--ink);padding:clamp(48px,6vw,84px) var(--x)}
+.gal-h{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:center;gap:6px 16px;text-align:center;margin-bottom:28px}
+.gal-h b{font:700 28px/1.1 var(--type-family);text-transform:uppercase;color:var(--cherry)}
+.gal-h span{font:400 18px/1.3 var(--type-family);color:rgb(43 10 15 / .72)}
+.mosaic{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:10px;max-width:1080px;margin:0 auto;padding:0;list-style:none}
+.g{position:relative;overflow:hidden;border-radius:14px;aspect-ratio:1;grid-column:span 3;background:var(--wine)}
+.g-cups{grid-column:span 6;grid-row:span 2}
+.g-gozinaki,.g-reindeer,.g-mugs{grid-column:span 4}
+.g img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.g .plaque{left:50%;right:auto;bottom:8px;width:max-content;max-width:calc(100% - 16px);transform:translateX(-50%);padding:3px;border-radius:8px}
+.g .plaque h3{margin:1px;padding:6px 10px 5px;border:1px solid var(--ink);border-radius:5px;text-align:center;font:400 12px/1.2 var(--type-family);letter-spacing:.1em;text-transform:uppercase}
+@media (max-width:680px){
+  .gal{padding:44px 16px}
+  .gal-h{margin-bottom:22px}
+  .gal-h b{font-size:22px}.gal-h span{font-size:16px}
+  .mosaic{gap:8px}
+  .g{grid-column:span 6;border-radius:12px}
+  .g-reindeer,.g-mugs{grid-column:span 6}
+  .g-cups{grid-column:span 12;grid-row:auto}
+  .g-gozinaki{grid-column:span 12;order:1}
+  .g .plaque{bottom:6px}
+  .g .plaque h3{font-size:10.5px;letter-spacing:.06em;padding:5px 6px 4px}
+}
+/* Noto Sans companion cuts share one CSS face across all three scripts. */
+@font-face{font-family:'Noto Sans';src:url(assets/locale-fonts/noto-sans-latin-cyrillic.woff2) format('woff2');font-weight:400 800;font-display:swap;unicode-range:U+0000-024F,U+0300-036F,U+0400-052F,U+1E00-1EFF,U+2000-206F,U+20A0-20CF,U+2190-21FF,U+2212,U+25A0-25FF}
+@font-face{font-family:'Noto Sans';src:url(assets/locale-fonts/noto-sans-georgian.woff2) format('woff2');font-weight:400 800;font-display:swap;unicode-range:U+10A0-10FF,U+1C90-1CBF,U+2D00-2D2F}
+@font-face{font-family:'Noto Sans Clean Outline';src:url(assets/locale-fonts/noto-sans-cyrillic-outline.woff2) format('woff2');font-weight:700;font-display:swap;unicode-range:U+0400-052F}
+/* Flatten overlapping Cyrillic contours before applying Safari's text stroke. */
+html[lang="ru"] :is(.hero h1 .out,.panel h3 em,.cec-title){font-family:'Noto Sans Clean Outline',var(--type-family)}
+
+.hero-top .lang{display:grid;place-items:center}
+.hero-top .langs{flex:none}
+.hero-top .pill-top{margin-left:0}
+.langs{
+  --lang-size:44px;--lang-gap:2px;--lang-pad:3px;--lang-index:0;
+  position:relative;isolation:isolate;gap:var(--lang-gap);padding:var(--lang-pad);
+}
+.langs::before{
+  content:"";position:absolute;z-index:-1;
+  inset-block-start:var(--lang-pad);inset-inline-start:var(--lang-pad);
+  width:var(--lang-size);height:var(--lang-size);
+  border-radius:50%;background:var(--cream);pointer-events:none;
+  transform:translateX(calc(var(--lang-index) * (var(--lang-size) + var(--lang-gap))));
+}
+.langs.is-ready::before{transition:transform 260ms cubic-bezier(.22,1,.36,1)}
+.lang[aria-current="page"]{color:var(--wine)}
+@media (prefers-reduced-motion:reduce){.langs.is-ready::before{transition:none}}
+
+.gal-h b,.menu-h,.panel h3,.info-name,.foot h2{
+  font:700 var(--type-section)/1.1 var(--type-family);
+  letter-spacing:.01em;
+}
+.cat summary,.cec-title,.bar-toggle,.thanks h3{
+  font:700 var(--type-subheading)/1.2 var(--type-family);
+  letter-spacing:.025em;
+}
+.hero h1{font-weight:700}
+.hero h1 :is(.out,b){font:inherit}
+.hero-sub{min-height:3em}
+:is(.pill,.lpb-bar a.order,.go,.info-pills a){
+  width:min(100%,var(--action-width));height:var(--action-height);min-height:var(--action-height);
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:0 12px;
+  border-radius:999px;text-align:center;
+  font:700 13px/1.2 var(--type-family);letter-spacing:.025em;text-transform:uppercase;
+}
+.info-pills{flex-wrap:wrap}
+.pill-top{flex:none}
+@media (min-width:681px){.hero-link{min-height:var(--action-height)}}
+@media (max-width:680px){
+  :root{--action-width:194px}
+  .hero-top a.pill-top{display:none}
+  .hero-act{flex-direction:column;align-items:flex-start;gap:12px}
+  .hero-link{min-height:var(--action-height)}
+  .lpb-bar .logo{font-size:19px;gap:5px}
+  .lpb-bar .logo svg{width:28px}
+  .lpb-bar a.order{flex-shrink:0}
+}
+@media (max-width:360px){
+  :root{--action-width:164px}
+  .hero-sub{min-height:4.5em}
+  :is(.pill,.lpb-bar a.order,.go,.info-pills a){padding-inline:8px}
+}
+@media (max-width:680px){
+  .hero-top{gap:8px}
+  .hero-top .logo{font-size:22px;gap:4px}
+  .hero-top .logo svg{width:32px}
+}
+@media (max-width:360px){
+  .hero-top{display:grid;grid-template-columns:44px minmax(0,1fr) max-content;gap:2px}
+  .hero-top .logo{min-width:0;font-size:16px;gap:2px}
+  .hero-top .logo svg{width:21px}
+  .hero-top .langs{--lang-gap:0px;--lang-pad:1px}
+  .lpb-bar{gap:8px;padding-inline:8px}
+  .lpb-bar .logo{font-size:17px;gap:4px}
+  .lpb-bar .logo svg{width:24px}
+}
+
+</style>
+<link rel="stylesheet" href="motion.css">
+</head>
+<body>
+<header class="hero" id="top">
+  <div class="hero-card">
+    <picture><source type="image/avif" srcset="assets/clone-v2/r4/hero-640.avif 640w, assets/clone-v2/r4/hero-960.avif 960w, assets/clone-v2/r4/hero-1456.avif 1456w" sizes="100vw"><source type="image/webp" srcset="assets/clone-v2/r4/hero-640.webp 640w, assets/clone-v2/r4/hero-960.webp 960w, assets/clone-v2/r4/hero-1456.webp 1456w" sizes="100vw"><img class="hero-bg" data-ph-id="hero" src="assets/clone-v2/hero.jpg" width="1456" height="816" alt="" fetchpriority="high" decoding="async"></picture>
+    <div class="garland garland-hero" data-garland aria-hidden="true"></div>
+    <div class="hero-top">
+      <button class="burger" aria-expanded="false" aria-controls="drawer" data-aria="menu_open_aria"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18"/><path d="M3 12h18"/><path d="M3 18h18"/></svg></button>
+      <a class="logo" href="#top"><span data-mark></span><span data-t="brand"></span></a>
+      <nav class="langs" data-aria="language_label" aria-label="Language">
+        <a class="lang" href="?lang=en" hreflang="en" lang="en" aria-label="EN · English">EN</a>
+        <a class="lang" href="?lang=ru" hreflang="ru" lang="ru" aria-label="RU · Русский">RU</a>
+        <a class="lang" href="?lang=ka" hreflang="ka" lang="ka" aria-label="KA · ქართული">KA</a>
+      </nav>
+      <a class="pill pill-top" href="#book" data-book data-t="cta"></a>
+    </div>
+    <div class="hero-copy">
+      <h1><span class="out"><span data-t="h1_out_1"></span><br><span data-t="h1_out_2"></span></span><b data-t="h1_solid"></b></h1>
+      <div class="hero-side">
+        <p class="hero-sub" data-t="hero_sub"></p>
+        <div class="hero-act"><a class="pill" href="#book" data-book><span data-t="cta"></span><span class="pill-arrow" aria-hidden="true">→</span></a><a class="hero-link" href="#menu" data-t="hero_link"></a></div>
+      </div>
+    </div>
+    <svg class="spin" viewBox="0 0 112 112" aria-hidden="true"><defs><path id="ring" d="M56 56m-44 0a44 44 0 1 1 88 0a44 44 0 1 1-88 0"/></defs><text><textPath href="#ring" textLength="272">KOLGA · BATUMI · KOLGA · BATUMI ·</textPath></text><circle cx="56" cy="56" r="17" fill="none" stroke="currentColor"/></svg>
+  </div>
+  <nav class="drawer" id="drawer" hidden><a href="#menu" data-t="nav_menu"></a><a href="#room" data-t="nav_room"></a><a href="#find" data-t="nav_find"></a></nav>
+</header>
+<main>
+<section class="gal" id="gallery">
+  <h2 class="gal-h"><b data-t="why_h">A warm place for winter</b> <span data-t="gallery_intro">Come in and take your time.</span></h2>
+  <ul class="mosaic">
+    <li class="g g-cups"><picture><source type="image/avif" srcset="assets/clone-v2/r4/cups-400.avif 400w, assets/clone-v2/r4/cups-720.avif 720w, assets/clone-v2/r4/cups-1000.avif 1000w" sizes="(max-width:680px) calc(100vw - 32px), 560px"><source type="image/webp" srcset="assets/clone-v2/r4/cups-400.webp 400w, assets/clone-v2/r4/cups-720.webp 720w, assets/clone-v2/r4/cups-1000.webp 1000w" sizes="(max-width:680px) calc(100vw - 32px), 560px"><img src="assets/clone-v2/why-1-f.jpg" width="1000" height="1000" decoding="async" alt="Two festive cups of coffee held up by the tree" data-alt="alt_cups" loading="lazy" style="object-position:50% 30%"></picture></li>
+<li class="g g-cake"><picture><source type="image/avif" srcset="assets/clone-v2/r4/cake-400.avif 400w, assets/clone-v2/r4/cake-720.avif 720w, assets/clone-v2/r4/cake-800.avif 800w" sizes="(max-width:680px) 50vw, 370px"><source type="image/webp" srcset="assets/clone-v2/r4/cake-400.webp 400w, assets/clone-v2/r4/cake-720.webp 720w, assets/clone-v2/r4/cake-800.webp 800w" sizes="(max-width:680px) 50vw, 370px"><img src="assets/clone-v2/dish-2-f.jpg" width="800" height="1200" decoding="async" alt="A cake with cherries on top" data-alt="alt_cake" loading="lazy" style="object-position:50% 72%"></picture><div class="plaque"><h3 data-t="dish_2_t">Cherry cake</h3></div></li>
+<li class="g g-choco"><picture><source type="image/avif" srcset="assets/clone-v2/r4/choco-400.avif 400w, assets/clone-v2/r4/choco-720.avif 720w, assets/clone-v2/r4/choco-800.avif 800w" sizes="(max-width:680px) 50vw, 370px"><source type="image/webp" srcset="assets/clone-v2/r4/choco-400.webp 400w, assets/clone-v2/r4/choco-720.webp 720w, assets/clone-v2/r4/choco-800.webp 800w" sizes="(max-width:680px) 50vw, 370px"><img src="assets/clone-v2/dish-5-f.jpg" width="800" height="1400" decoding="async" alt="A mug of hot chocolate with marshmallows" data-alt="alt_choco" loading="lazy" style="object-position:50% 68%"></picture><div class="plaque"><h3 data-t="dish_5_t">Hot chocolate</h3></div></li>
+<li class="g g-bun"><picture><source type="image/avif" srcset="assets/clone-v2/r4/bun-400.avif 400w, assets/clone-v2/r4/bun-720.avif 720w, assets/clone-v2/r4/bun-800.avif 800w" sizes="(max-width:680px) 50vw, 370px"><source type="image/webp" srcset="assets/clone-v2/r4/bun-400.webp 400w, assets/clone-v2/r4/bun-720.webp 720w, assets/clone-v2/r4/bun-800.webp 800w" sizes="(max-width:680px) 50vw, 370px"><img src="assets/clone-v2/dish-4-f.jpg" width="800" height="1422" decoding="async" alt="A cherry pastry on a plate" data-alt="alt_bun" loading="lazy" style="object-position:50% 46%"></picture><div class="plaque"><h3 data-t="dish_4_t">Cherry bun</h3></div></li>
+<li class="g g-latte"><picture><source type="image/avif" srcset="assets/clone-v2/r4/latte-400.avif 400w, assets/clone-v2/r4/latte-720.avif 720w, assets/clone-v2/r4/latte-736.avif 736w" sizes="(max-width:680px) 50vw, 370px"><source type="image/webp" srcset="assets/clone-v2/r4/latte-400.webp 400w, assets/clone-v2/r4/latte-720.webp 720w, assets/clone-v2/r4/latte-736.webp 736w" sizes="(max-width:680px) 50vw, 370px"><img src="assets/clone-v2/dish-6.jpg" width="736" height="1308" decoding="async" alt="A latte with a Christmas tree in the foam" data-alt="alt_latte" loading="lazy" style="object-position:50% 72%"></picture><div class="plaque"><h3 data-t="dish_6_t">Christmas latte</h3></div></li>
+<li class="g g-gozinaki"><picture><source type="image/avif" srcset="assets/clone-v2/r4/gozinaki-400.avif 400w, assets/clone-v2/r4/gozinaki-720.avif 720w, assets/clone-v2/r4/gozinaki-800.avif 800w" sizes="(max-width:680px) calc(100vw - 32px), 370px"><source type="image/webp" srcset="assets/clone-v2/r4/gozinaki-400.webp 400w, assets/clone-v2/r4/gozinaki-720.webp 720w, assets/clone-v2/r4/gozinaki-800.webp 800w" sizes="(max-width:680px) calc(100vw - 32px), 370px"><img src="assets/clone-v2/dish-3.jpg" width="800" height="800" decoding="async" alt="Gozinaki, walnuts set in honey" data-alt="alt_gozinaki" loading="lazy" style="object-position:50% 50%"></picture><div class="plaque"><h3 data-t="dish_3_t">Gozinaki</h3></div></li>
+<li class="g g-reindeer"><picture><source type="image/avif" srcset="assets/clone-v2/r4/reindeer-400.avif 400w, assets/clone-v2/r4/reindeer-640.avif 640w" sizes="(max-width:680px) 50vw, 370px"><source type="image/webp" srcset="assets/clone-v2/r4/reindeer-400.webp 400w, assets/clone-v2/r4/reindeer-640.webp 640w" sizes="(max-width:680px) 50vw, 370px"><img src="assets/clone-v2/why-3.jpg" width="640" height="960" decoding="async" alt="Croissants decorated as reindeer" data-alt="alt_reindeer" loading="lazy" style="object-position:50% 80%"></picture><div class="plaque"><h3 data-t="dish_reindeer">Reindeer croissants</h3></div></li>
+<li class="g g-mugs"><picture><source type="image/avif" srcset="assets/clone-v2/r4/mugs-400.avif 400w, assets/clone-v2/r4/mugs-700.avif 700w" sizes="(max-width:680px) 50vw, 370px"><source type="image/webp" srcset="assets/clone-v2/r4/mugs-400.webp 400w, assets/clone-v2/r4/mugs-700.webp 700w" sizes="(max-width:680px) 50vw, 370px"><img src="assets/clone-v2/why-2-f.jpg" width="700" height="1050" decoding="async" alt="Mugs of cocoa held together by a fireplace" data-alt="alt_mugs" loading="lazy" style="object-position:50% 82%"></picture></li>
+  </ul>
+</section>
+
+<section class="menu" id="menu">
+  <div class="menu-in">
+    <div class="lpb"><div class="lpb-bar"><a class="logo" href="#top"><span data-mark></span><span data-t="brand"></span></a><a class="order" href="#book" data-book data-t="cta"></a></div></div>
+    <div class="lpb" style="margin-top:10px">
+      <h2 class="menu-h" data-t="menu_h"></h2>
+      <div id="cats"></div>
+    </div>
+  </div>
+</section>
+
+<section class="room" id="room">
+  <div class="room-pin"><div class="room-strip" id="strip"></div></div>
+</section>
+
+<section class="visit" id="find">
+  <div class="bar" id="book">
+    <button class="bar-toggle" aria-expanded="true" aria-controls="bar-body"><span data-t="book_bar"></span></button>
+    <div class="bar-body" id="bar-body"><div class="booking-stage">
+      <form class="step" data-step="1" novalidate>
+        <fieldset class="f"><legend data-t="label_date"></legend>
+          <div class="chips">
+            <label class="chip"><input type="radio" name="date" value="today" checked><span data-t="chip_today"></span></label>
+            <label class="chip"><input type="radio" name="date" value="tomorrow"><span data-t="chip_tomorrow"></span></label>
+            <label class="chip"><input type="radio" name="date" value="pick"><span data-t="chip_pick"></span></label>
+          </div>
+          <input class="date" type="date" hidden data-aria="chip_pick">
+        </fieldset>
+        <fieldset class="f"><legend data-t="label_time"></legend><div class="chips" id="times"></div></fieldset>
+        <fieldset class="f"><legend data-t="label_guests"></legend><div class="guest-stepper" role="group" data-aria="stepper_label">
+          <button type="button" data-guest="-1" aria-label="−">−</button>
+          <output id="guest-count" aria-live="polite">2</output>
+          <button type="button" data-guest="1" aria-label="+">+</button>
+          <input type="hidden" name="guests" value="2">
+        </div></fieldset>
+        <button class="go" data-t="form_continue"></button>
+        <p class="err" role="alert" hidden data-t="error_time"></p>
+      </form>
+      <form class="step" data-step="2" autocomplete="off" novalidate hidden>
+        <button class="back" type="button" data-aria="back_aria"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 12H5M11 5l-7 7 7 7"/></svg></button>
+        <label class="f"><span data-t="form_name"></span><input class="input" name="name" autocomplete="off"></label>
+        <label class="f"><span data-t="label_contact"></span><input class="input" name="contact" autocomplete="off" data-ph="contact_placeholder"></label>
+        <button class="go" data-t="submit"></button>
+        <p class="err" role="alert" hidden></p>
+      </form>
+      <div class="thanks" role="status" tabindex="-1" hidden><svg class="thanks-check" viewBox="0 0 32 32" aria-hidden="true"><path d="m6 16 7 7L27 9" pathLength="1"/></svg><h3 data-t="thanks_h"></h3><p data-t="thanks_line"></p><button class="go" type="button" data-again data-t="thanks_again"></button></div>
+    </div></div>
+  </div>
+  <div class="amps">
+    <picture><source type="image/avif" srcset="assets/clone-v2/r4/find-400.avif 400w, assets/clone-v2/r4/find-720.avif 720w, assets/clone-v2/r4/find-1000.avif 1000w" sizes="(max-width:860px) calc(100vw - 32px), 680px"><source type="image/webp" srcset="assets/clone-v2/r4/find-400.webp 400w, assets/clone-v2/r4/find-720.webp 720w, assets/clone-v2/r4/find-1000.webp 1000w" sizes="(max-width:860px) calc(100vw - 32px), 680px"><img src="assets/clone-v2/extra-1.jpg" width="1000" height="1000" decoding="async" data-ph-id="find" alt="Star-shaped lights in a café window" data-alt="alt_hero" loading="lazy"></picture>
+    <div class="info">
+      <h2 class="info-name" data-t="brand"></h2>
+      <p class="info-p" data-t="find_p"></p>
+      <dl>
+        <div><dt data-t="row_hours"></dt><dd data-t="foot_hours"></dd></div>
+        <div><dt data-t="row_address"></dt><dd data-t="foot_addr"></dd></div>
+        <div><dt data-t="row_social"></dt><dd>@kolga.batumi</dd></div>
+      </dl>
+      <div class="info-pills"><a href="#book" data-book data-t="pill_book"></a><a href="#menu" data-t="pill_menu"></a></div>
+    </div>
+  </div>
+</section>
+</main>
+<footer>
+  <svg class="wave" viewBox="0 0 1440 140" preserveAspectRatio="none" aria-hidden="true"><path d="M0 140 L0 60 C 240 -20, 480 -20, 720 50 C 960 120, 1200 120, 1440 40 L 1440 140 Z" fill="rgb(99,0,30)"/></svg>
+  <div class="foot">
+    <div class="garland garland-foot" data-garland aria-hidden="true"></div>
+    <p class="kicker" data-t="foot_kicker"></p>
+    <h2><span class="out" data-t="foot_out"></span><b data-t="foot_it"></b></h2>
+    <a class="pill foot-cta" href="#book" data-book><span data-t="foot_cta"></span><span class="pill-arrow" aria-hidden="true">→</span></a>
+    <div class="foot-logo"><a class="logo" href="#top"><span data-mark></span><span data-t="brand"></span></a></div>
+    <p class="legal" data-t="footer_credit">Concept project · design by Denys Pukach</p>
+  </div>
+</footer>
+<script src="assets/clone/lenis.min.js"></script>
+<script id="kolga-locales" type="application/json">
+{
+  "en": {
+    "nav_menu": "Menu",
+    "nav_room": "The room",
+    "nav_find": "Find us",
+    "menu_open_aria": "Open navigation",
+    "label_date": "Date",
+    "chip_today": "Today",
+    "chip_tomorrow": "Tomorrow",
+    "chip_pick": "Pick a date",
+    "label_time": "Time",
+    "label_guests": "Guests",
+    "form_continue": "Continue",
+    "error_time": "Choose a time",
+    "back_aria": "Back",
+    "form_name": "Name",
+    "label_contact": "Phone or messenger",
+    "contact_placeholder": "Number or @username",
+    "submit": "Book a table",
+    "thanks_h": "All done",
+    "thanks_line": "Demo booking, no data is sent",
+    "thanks_again": "Start again",
+    "error_name": "Tell us your name",
+    "error_contact": "Leave a phone number or messenger",
+    "foot_hours": "Daily, 09:00–23:00",
+    "foot_addr": "39 Mazniashvili St, Old Batumi",
+    "h1_out_1": "Christmas",
+    "h1_out_2": "coffee",
+    "h1_solid": "in Old Batumi",
+    "hero_sub": "Warm lights, good coffee and fresh pastry. Book a table with us.",
+    "cta": "Book a table",
+    "hero_link": "See the menu",
+    "why_h": "A warm place for winter",
+    "why_p": "Come in, sit down and take your time.",
+    "why_btn": "See the room",
+    "dish_kicker": "Holiday favourites",
+    "dish_h": "Made for the season",
+    "dish_1_t": "Khachapuri",
+    "dish_1_s": "Cheese, butter and egg",
+    "dish_2_t": "Cherry cake",
+    "dish_2_s": "Sour cherries and cream",
+    "dish_3_t": "Gozinaki",
+    "dish_3_s": "Walnuts set in honey",
+    "dish_4_t": "Cherry bun",
+    "dish_4_s": "Soft bun, cherry filling",
+    "dish_5_t": "Hot chocolate",
+    "dish_5_s": "Dark chocolate and cream",
+    "dish_6_t": "Christmas latte",
+    "dish_6_s": "Cinnamon, clove and orange",
+    "menu_h": "Menu",
+    "cat_1": "Coffee",
+    "cat_1_item_1": "Espresso",
+    "cat_1_item_1_desc": "Short, strong and dark",
+    "cat_1_item_2": "Turkish coffee",
+    "cat_1_item_2_desc": "Brewed slowly in a cezve",
+    "cat_1_item_3": "Americano",
+    "cat_1_item_3_desc": "Espresso with hot water",
+    "cat_1_item_4": "Cappuccino",
+    "cat_1_item_4_desc": "Espresso, milk and thick foam",
+    "cat_1_item_5": "Flat white",
+    "cat_1_item_5_desc": "Double espresso, silky milk",
+    "cat_1_item_6": "Latte",
+    "cat_1_item_6_desc": "Espresso with lots of milk",
+    "cat_1_item_7": "Raf",
+    "cat_1_item_7_desc": "Espresso, cream and vanilla",
+    "cat_2": "Winter drinks",
+    "cat_2_item_1": "Hot chocolate",
+    "cat_2_item_1_desc": "Dark chocolate with whipped cream",
+    "cat_2_item_2": "Christmas latte",
+    "cat_2_item_2_desc": "Cinnamon, clove and orange peel",
+    "cat_2_item_3": "Cherry mulled juice",
+    "cat_2_item_3_desc": "Hot cherry juice with spices",
+    "cat_2_item_4": "Mountain herb tea",
+    "cat_2_item_4_desc": "Thyme, mint and wild herbs",
+    "cat_2_item_5": "Sea buckthorn tea",
+    "cat_2_item_5_desc": "Sea buckthorn, ginger and honey",
+    "cat_2_item_6": "Orange cinnamon tea",
+    "cat_2_item_6_desc": "Black tea, orange, cinnamon",
+    "cat_2_item_7": "Tangerine lemonade",
+    "cat_2_item_7_desc": "Batumi tangerines, lemon and soda",
+    "cat_3": "Breakfast",
+    "cat_3_item_1": "Syrniki",
+    "cat_3_item_1_desc": "Cottage cheese pancakes, cherry jam",
+    "cat_3_item_2": "Oatmeal with baked apple",
+    "cat_3_item_2_desc": "Oats, apple, cinnamon and walnuts",
+    "cat_3_item_3": "Fried eggs with sulguni",
+    "cat_3_item_3_desc": "Two eggs, melted sulguni, bread",
+    "cat_3_item_4": "Pancakes with berries",
+    "cat_3_item_4_desc": "Three pancakes, berries and honey",
+    "cat_3_item_5": "Granola and matsoni",
+    "cat_3_item_5_desc": "Georgian yoghurt, granola and fruit",
+    "cat_3_item_6": "Avocado toast",
+    "cat_3_item_6_desc": "Sourdough, avocado and soft egg",
+    "cat_3_item_7": "Kolga breakfast plate",
+    "cat_3_item_7_desc": "Eggs, sulguni, vegetables and bread",
+    "cat_4": "Savoury",
+    "cat_4_item_1": "Adjarian khachapuri",
+    "cat_4_item_1_desc": "Cheese boat with egg, butter",
+    "cat_4_item_2": "Imeretian khachapuri",
+    "cat_4_item_2_desc": "Round bread filled with cheese",
+    "cat_4_item_3": "Lobiani",
+    "cat_4_item_3_desc": "Flatbread filled with spiced beans",
+    "cat_4_item_4": "Chikhirtma soup",
+    "cat_4_item_4_desc": "Chicken soup with egg, lemon",
+    "cat_4_item_5": "Mushroom ketsi",
+    "cat_4_item_5_desc": "Baked mushrooms with melted sulguni",
+    "cat_4_item_6": "Chicken sandwich",
+    "cat_4_item_6_desc": "Roast chicken, herbs, walnut sauce",
+    "cat_4_item_7": "Beetroot and walnut salad",
+    "cat_4_item_7_desc": "Beetroot, walnuts, garlic and herbs",
+    "cat_5": "Sweet",
+    "cat_5_item_1": "Cherry cake",
+    "cat_5_item_1_desc": "Sour cherries and light cream",
+    "cat_5_item_2": "Gozinaki",
+    "cat_5_item_2_desc": "Walnuts in honey, for New Year",
+    "cat_5_item_3": "Cherry bun",
+    "cat_5_item_3_desc": "Soft bun with cherry filling",
+    "cat_5_item_4": "Napoleon",
+    "cat_5_item_4_desc": "Thin pastry layers with custard",
+    "cat_5_item_5": "Honey cake",
+    "cat_5_item_5_desc": "Honey layers with sour cream",
+    "cat_5_item_6": "Almond croissant",
+    "cat_5_item_6_desc": "Butter croissant with almond cream",
+    "cat_5_item_7": "Baklava",
+    "cat_5_item_7_desc": "Thin pastry, walnuts and syrup",
+    "room_1_a": "The",
+    "room_1_b": "window",
+    "room_1_p": "A quiet table with a view outside.",
+    "room_2_a": "The",
+    "room_2_b": "counter",
+    "room_2_p": "Watch us make your coffee.",
+    "room_3_a": "The",
+    "room_3_b": "big room",
+    "room_3_p": "Long tables for friends and family.",
+    "book_bar": "Book a table",
+    "find_p": "You’ll find us on Mazniashvili Street in Old Batumi. Book a table and come warm up.",
+    "pill_book": "Book a table",
+    "pill_menu": "Menu",
+    "row_hours": "Hours",
+    "row_address": "Address",
+    "row_social": "Instagram",
+    "foot_kicker": "This New Year",
+    "foot_out": "See you",
+    "foot_it": "at Kolga",
+    "foot_cta": "Book a table",
+    "alt_cake": "A cake with cherries on top",
+    "alt_bun": "A cherry pastry on a plate",
+    "alt_latte": "A latte with a Christmas tree in the foam",
+    "alt_choco": "A mug of hot chocolate with marshmallows",
+    "alt_reindeer": "Croissants decorated as reindeer",
+    "alt_gozinaki": "Gozinaki, walnuts set in honey",
+    "alt_mugs": "Mugs of cocoa held together by a fireplace",
+    "alt_hero": "Star-shaped lights in a café window",
+    "alt_cups": "Two festive cups of coffee held up by the tree",
+    "brand": "Kolga",
+    "page_title": "Kolga · Café in Old Batumi",
+    "page_description": "Coffee, pastry and fairy lights in Old Batumi.",
+    "language_label": "Language",
+    "gallery_intro": "Come in and take your time.",
+    "dish_reindeer": "Reindeer croissants",
+    "footer_credit": "Concept project · design by Denys Pukach",
+    "stepper_label": "Guests"
+  },
+  "ru": {
+    "nav_menu": "Меню",
+    "nav_room": "Зал",
+    "nav_find": "Как нас найти",
+    "menu_open_aria": "Открыть меню сайта",
+    "label_date": "Дата",
+    "chip_today": "Сегодня",
+    "chip_tomorrow": "Завтра",
+    "chip_pick": "Выбрать дату",
+    "label_time": "Время",
+    "label_guests": "Гости",
+    "form_continue": "Продолжить",
+    "error_time": "Выберите время",
+    "back_aria": "Назад",
+    "form_name": "Имя",
+    "label_contact": "Телефон или мессенджер",
+    "contact_placeholder": "Номер или @имя",
+    "submit": "Забронировать столик",
+    "thanks_h": "Готово",
+    "thanks_line": "Демонстрация бронирования. Данные не отправляются.",
+    "thanks_again": "Начать заново",
+    "error_name": "Введите имя",
+    "error_contact": "Укажите телефон или имя в мессенджере",
+    "foot_hours": "Ежедневно, 09:00–23:00",
+    "foot_addr": "Ул. Мазниашвили, 39, Старый Батуми",
+    "h1_out_1": "Рождественский",
+    "h1_out_2": "кофе",
+    "h1_solid": "в Старом Батуми",
+    "hero_sub": "Тёплый свет, хороший кофе и свежая выпечка. Забронируйте столик.",
+    "cta": "Забронировать столик",
+    "hero_link": "Посмотреть меню",
+    "why_h": "Тепло среди зимы",
+    "why_p": "Заходите, здесь можно никуда не спешить.",
+    "why_btn": "Посмотреть зал",
+    "dish_kicker": "Праздничное меню",
+    "dish_h": "Вкусы зимы",
+    "dish_1_t": "Хачапури",
+    "dish_1_s": "Сыр, масло и яйцо",
+    "dish_2_t": "Вишнёвый торт",
+    "dish_2_s": "Вишня и крем",
+    "dish_3_t": "Гозинаки",
+    "dish_3_s": "Грецкие орехи в мёде",
+    "dish_4_t": "Булочка с вишней",
+    "dish_4_s": "Мягкая булочка с вишнёвой начинкой",
+    "dish_5_t": "Горячий шоколад",
+    "dish_5_s": "Тёмный шоколад и сливки",
+    "dish_6_t": "Рождественский латте",
+    "dish_6_s": "Корица, гвоздика и апельсин",
+    "menu_h": "Меню",
+    "cat_1": "Кофе",
+    "cat_1_item_1": "Эспрессо",
+    "cat_1_item_1_desc": "Крепкий кофе в маленькой чашке",
+    "cat_1_item_2": "Кофе по-турецки",
+    "cat_1_item_2_desc": "Готовим на медленном огне в турке",
+    "cat_1_item_3": "Американо",
+    "cat_1_item_3_desc": "Эспрессо с горячей водой",
+    "cat_1_item_4": "Капучино",
+    "cat_1_item_4_desc": "Эспрессо, молоко и густая пенка",
+    "cat_1_item_5": "Флэт уайт",
+    "cat_1_item_5_desc": "Двойной эспрессо с нежной молочной пенкой",
+    "cat_1_item_6": "Латте",
+    "cat_1_item_6_desc": "Эспрессо с большой порцией молока",
+    "cat_1_item_7": "Раф",
+    "cat_1_item_7_desc": "Эспрессо, сливки и ваниль",
+    "cat_2": "Зимние напитки",
+    "cat_2_item_1": "Горячий шоколад",
+    "cat_2_item_1_desc": "Тёмный шоколад со взбитыми сливками",
+    "cat_2_item_2": "Рождественский латте",
+    "cat_2_item_2_desc": "Корица, гвоздика и апельсиновая цедра",
+    "cat_2_item_3": "Горячая вишня",
+    "cat_2_item_3_desc": "Горячий вишнёвый сок с пряностями",
+    "cat_2_item_4": "Чай из горных трав",
+    "cat_2_item_4_desc": "Чабрец, мята и дикорастущие травы",
+    "cat_2_item_5": "Облепиховый чай",
+    "cat_2_item_5_desc": "Облепиха, имбирь и мёд",
+    "cat_2_item_6": "Чай с апельсином и корицей",
+    "cat_2_item_6_desc": "Чёрный чай с апельсином и корицей",
+    "cat_2_item_7": "Мандариновый лимонад",
+    "cat_2_item_7_desc": "Батумские мандарины, лимон и газированная вода",
+    "cat_3": "Завтраки",
+    "cat_3_item_1": "Сырники",
+    "cat_3_item_1_desc": "Сырники из творога с вишнёвым вареньем",
+    "cat_3_item_2": "Овсянка с печёным яблоком",
+    "cat_3_item_2_desc": "Овсяные хлопья, яблоко, корица и грецкие орехи",
+    "cat_3_item_3": "Яичница с сулугуни",
+    "cat_3_item_3_desc": "Два яйца, расплавленный сулугуни и хлеб",
+    "cat_3_item_4": "Панкейки с ягодами",
+    "cat_3_item_4_desc": "Три панкейка, ягоды и мёд",
+    "cat_3_item_5": "Гранола с мацони",
+    "cat_3_item_5_desc": "Мацони, гранола и фрукты",
+    "cat_3_item_6": "Тост с авокадо",
+    "cat_3_item_6_desc": "Хлеб на закваске, авокадо и яйцо с мягким желтком",
+    "cat_3_item_7": "Завтрак Kolga",
+    "cat_3_item_7_desc": "Яйца, сулугуни, овощи и хлеб",
+    "cat_4": "Несладкое",
+    "cat_4_item_1": "Хачапури по-аджарски",
+    "cat_4_item_1_desc": "Лодочка с сыром, яйцом и маслом",
+    "cat_4_item_2": "Хачапури по-имеретински",
+    "cat_4_item_2_desc": "Круглая лепёшка с сыром",
+    "cat_4_item_3": "Лобиани",
+    "cat_4_item_3_desc": "Лепёшка с пряной фасолью",
+    "cat_4_item_4": "Чихиртма",
+    "cat_4_item_4_desc": "Куриный суп с яйцом и лимоном",
+    "cat_4_item_5": "Грибы на кеци",
+    "cat_4_item_5_desc": "Запечённые грибы под сулугуни",
+    "cat_4_item_6": "Сэндвич с курицей",
+    "cat_4_item_6_desc": "Запечённая курица, зелень и ореховый соус",
+    "cat_4_item_7": "Салат со свёклой и орехами",
+    "cat_4_item_7_desc": "Свёкла, грецкие орехи, чеснок и зелень",
+    "cat_5": "Десерты",
+    "cat_5_item_1": "Вишнёвый торт",
+    "cat_5_item_1_desc": "Вишня и лёгкий крем",
+    "cat_5_item_2": "Гозинаки",
+    "cat_5_item_2_desc": "Новогоднее лакомство из орехов и мёда",
+    "cat_5_item_3": "Булочка с вишней",
+    "cat_5_item_3_desc": "Мягкая булочка с вишнёвой начинкой",
+    "cat_5_item_4": "Наполеон",
+    "cat_5_item_4_desc": "Тонкие коржи с заварным кремом",
+    "cat_5_item_5": "Медовик",
+    "cat_5_item_5_desc": "Медовые коржи со сметанным кремом",
+    "cat_5_item_6": "Миндальный круассан",
+    "cat_5_item_6_desc": "Сливочный круассан с миндальным кремом",
+    "cat_5_item_7": "Пахлава",
+    "cat_5_item_7_desc": "Тонкое тесто, грецкие орехи и сироп",
+    "room_1_a": "Столик",
+    "room_1_b": "у окна",
+    "room_1_p": "Тихое место с видом на улицу.",
+    "room_2_a": "Стойка",
+    "room_2_b": "бариста",
+    "room_2_p": "Посмотрите, как мы готовим ваш кофе.",
+    "room_3_a": "Большой",
+    "room_3_b": "зал",
+    "room_3_p": "Длинные столы для семьи и друзей.",
+    "book_bar": "Забронировать столик",
+    "find_p": "Мы на улице Мазниашвили в Старом Батуми. Заходите согреться.",
+    "pill_book": "Забронировать столик",
+    "pill_menu": "Меню",
+    "row_hours": "Часы работы",
+    "row_address": "Адрес",
+    "row_social": "Instagram",
+    "foot_kicker": "В этот Новый год",
+    "foot_out": "До встречи",
+    "foot_it": "в Kolga",
+    "foot_cta": "Забронировать столик",
+    "alt_cake": "Торт, украшенный вишней",
+    "alt_bun": "Булочка с вишней на тарелке",
+    "alt_latte": "Латте с ёлочкой на молочной пенке",
+    "alt_choco": "Кружка горячего шоколада с маршмеллоу",
+    "alt_reindeer": "Круассаны, украшенные в виде оленей",
+    "alt_gozinaki": "Гозинаки из грецких орехов и мёда",
+    "alt_mugs": "Кружки какао у камина",
+    "alt_hero": "Гирлянда со звёздами в окне кофейни",
+    "alt_cups": "Два праздничных стаканчика с кофе у ёлки",
+    "brand": "Kolga",
+    "page_title": "Kolga · Кофейня в Старом Батуми",
+    "page_description": "Кофе, выпечка и праздничные огни в Старом Батуми.",
+    "language_label": "Язык",
+    "gallery_intro": "Заходите, здесь можно никуда не спешить.",
+    "dish_reindeer": "Круассаны-олени",
+    "footer_credit": "Concept project · design by Denys Pukach",
+    "stepper_label": "Гости"
+  },
+  "ka": {
+    "nav_menu": "მენიუ",
+    "nav_room": "დარბაზი",
+    "nav_find": "როგორ გვიპოვოთ",
+    "menu_open_aria": "საიტის მენიუს გახსნა",
+    "label_date": "თარიღი",
+    "chip_today": "დღეს",
+    "chip_tomorrow": "ხვალ",
+    "chip_pick": "თარიღის არჩევა",
+    "label_time": "დრო",
+    "label_guests": "სტუმრები",
+    "form_continue": "გაგრძელება",
+    "error_time": "აირჩიეთ დრო",
+    "back_aria": "უკან",
+    "form_name": "სახელი",
+    "label_contact": "ტელეფონი ან მესენჯერი",
+    "contact_placeholder": "ნომერი ან @სახელი",
+    "submit": "მაგიდის დაჯავშნა",
+    "thanks_h": "მზადაა",
+    "thanks_line": "დაჯავშნის დემო. მონაცემები არ იგზავნება.",
+    "thanks_again": "თავიდან დაწყება",
+    "error_name": "შეიყვანეთ სახელი",
+    "error_contact": "მიუთითეთ ნომერი ან სახელი მესენჯერში",
+    "foot_hours": "ყოველდღე, 09:00–23:00",
+    "foot_addr": "მაზნიაშვილის ქუჩა 39, ძველი ბათუმი",
+    "h1_out_1": "საშობაო",
+    "h1_out_2": "ყავა",
+    "h1_solid": "ძველ ბათუმში",
+    "hero_sub": "თბილი განათება, კარგი ყავა და ახალი ნამცხვრები. დაჯავშნეთ მაგიდა.",
+    "cta": "მაგიდის დაჯავშნა",
+    "hero_link": "მენიუს ნახვა",
+    "why_h": "თბილი კუთხე ზამთარში",
+    "why_p": "შემოდით და ცოტა ხნით შეისვენეთ.",
+    "why_btn": "დარბაზის ნახვა",
+    "dish_kicker": "სადღესასწაულო მენიუ",
+    "dish_h": "ზამთრის გემოები",
+    "dish_1_t": "ხაჭაპური",
+    "dish_1_s": "ყველი, კარაქი და კვერცხი",
+    "dish_2_t": "ალუბლის ტორტი",
+    "dish_2_s": "ალუბალი და კრემი",
+    "dish_3_t": "გოზინაყი",
+    "dish_3_s": "ნიგოზი თაფლში",
+    "dish_4_t": "ალუბლის ფუნთუშა",
+    "dish_4_s": "რბილი ფუნთუშა ალუბლის გულსართით",
+    "dish_5_t": "ცხელი შოკოლადი",
+    "dish_5_s": "შავი შოკოლადი და ნაღები",
+    "dish_6_t": "საშობაო ლატე",
+    "dish_6_s": "დარიჩინი, მიხაკი და ფორთოხალი",
+    "menu_h": "მენიუ",
+    "cat_1": "ყავა",
+    "cat_1_item_1": "ესპრესო",
+    "cat_1_item_1_desc": "მაგარი ყავა პატარა ფინჯანში",
+    "cat_1_item_2": "თურქული ყავა",
+    "cat_1_item_2_desc": "ნელ ცეცხლზე მომზადებული ყავა",
+    "cat_1_item_3": "ამერიკანო",
+    "cat_1_item_3_desc": "ესპრესო ცხელი წყლით",
+    "cat_1_item_4": "კაპუჩინო",
+    "cat_1_item_4_desc": "ესპრესო, რძე და სქელი ქაფი",
+    "cat_1_item_5": "ფლეთ უაითი",
+    "cat_1_item_5_desc": "ორმაგი ესპრესო რძის ნაზი ქაფით",
+    "cat_1_item_6": "ლატე",
+    "cat_1_item_6_desc": "ესპრესო ბევრი რძით",
+    "cat_1_item_7": "რაფი",
+    "cat_1_item_7_desc": "ესპრესო, ნაღები და ვანილი",
+    "cat_2": "ზამთრის სასმელები",
+    "cat_2_item_1": "ცხელი შოკოლადი",
+    "cat_2_item_1_desc": "შავი შოკოლადი ათქვეფილი ნაღებით",
+    "cat_2_item_2": "საშობაო ლატე",
+    "cat_2_item_2_desc": "დარიჩინი, მიხაკი და ფორთოხლის ცედრა",
+    "cat_2_item_3": "ალუბლის ცხელი წვენი",
+    "cat_2_item_3_desc": "ალუბლის წვენი სანელებლებით",
+    "cat_2_item_4": "მთის ბალახების ჩაი",
+    "cat_2_item_4_desc": "ბეგქონდარა, პიტნა და ველური ბალახები",
+    "cat_2_item_5": "ქაცვის ჩაი",
+    "cat_2_item_5_desc": "ქაცვი, კოჭა და თაფლი",
+    "cat_2_item_6": "ჩაი ფორთოხლითა და დარიჩინით",
+    "cat_2_item_6_desc": "შავი ჩაი ფორთოხლითა და დარიჩინით",
+    "cat_2_item_7": "მანდარინის ლიმონათი",
+    "cat_2_item_7_desc": "ბათუმის მანდარინი, ლიმონი და გაზიანი წყალი",
+    "cat_3": "საუზმე",
+    "cat_3_item_1": "ხაჭოს ბლინები",
+    "cat_3_item_1_desc": "ხაჭოს ბლინები ალუბლის მურაბით",
+    "cat_3_item_2": "შვრიის ფაფა გამომცხვარი ვაშლით",
+    "cat_3_item_2_desc": "შვრია, ვაშლი, დარიჩინი და ნიგოზი",
+    "cat_3_item_3": "შემწვარი კვერცხი სულგუნით",
+    "cat_3_item_3_desc": "ორი კვერცხი, გამდნარი სულგუნი და პური",
+    "cat_3_item_4": "ფენქეიქები კენკრით",
+    "cat_3_item_4_desc": "სამი ფენქეიქი, კენკრა და თაფლი",
+    "cat_3_item_5": "გრანოლა მაწვნით",
+    "cat_3_item_5_desc": "მაწონი, გრანოლა და ხილი",
+    "cat_3_item_6": "ავოკადოს ტოსტი",
+    "cat_3_item_6_desc": "ბუნებრივ საფუარზე გამომცხვარი პური, ავოკადო და თოხლო კვერცხი",
+    "cat_3_item_7": "ქოლგას საუზმე",
+    "cat_3_item_7_desc": "კვერცხი, სულგუნი, ბოსტნეული და პური",
+    "cat_4": "კერძები",
+    "cat_4_item_1": "აჭარული ხაჭაპური",
+    "cat_4_item_1_desc": "ნავის ფორმის ხაჭაპური ყველით, კვერცხითა და კარაქით",
+    "cat_4_item_2": "იმერული ხაჭაპური",
+    "cat_4_item_2_desc": "მრგვალი ხაჭაპური ყველის გულსართით",
+    "cat_4_item_3": "ლობიანი",
+    "cat_4_item_3_desc": "ლობიოს გულსართი სანელებლებით",
+    "cat_4_item_4": "ჩიხირთმა",
+    "cat_4_item_4_desc": "ქათმის წვნიანი კვერცხითა და ლიმონით",
+    "cat_4_item_5": "სოკო კეცზე",
+    "cat_4_item_5_desc": "გამომცხვარი სოკო გამდნარი სულგუნით",
+    "cat_4_item_6": "ქათმის სენდვიჩი",
+    "cat_4_item_6_desc": "შემწვარი ქათამი, მწვანილი და ნიგვზის სოუსი",
+    "cat_4_item_7": "ჭარხლის სალათი ნიგვზით",
+    "cat_4_item_7_desc": "ჭარხალი, ნიგოზი, ნიორი და მწვანილი",
+    "cat_5": "დესერტები",
+    "cat_5_item_1": "ალუბლის ტორტი",
+    "cat_5_item_1_desc": "ალუბალი და მსუბუქი კრემი",
+    "cat_5_item_2": "გოზინაყი",
+    "cat_5_item_2_desc": "საახალწლო ტკბილეული ნიგვზითა და თაფლით",
+    "cat_5_item_3": "ალუბლის ფუნთუშა",
+    "cat_5_item_3_desc": "რბილი ფუნთუშა ალუბლის გულსართით",
+    "cat_5_item_4": "ნაპოლეონი",
+    "cat_5_item_4_desc": "თხელი ფენები მოხარშული კრემით",
+    "cat_5_item_5": "თაფლის ტორტი",
+    "cat_5_item_5_desc": "თაფლის ფენები არაჟნის კრემით",
+    "cat_5_item_6": "ნუშის კრუასანი",
+    "cat_5_item_6_desc": "კარაქიანი კრუასანი ნუშის კრემით",
+    "cat_5_item_7": "ბაქლავა",
+    "cat_5_item_7_desc": "თხელი ცომი, ნიგოზი და სიროფი",
+    "room_1_a": "მაგიდა",
+    "room_1_b": "ფანჯარასთან",
+    "room_1_p": "წყნარი ადგილი ქუჩის ხედით.",
+    "room_2_a": "ყავის",
+    "room_2_b": "დახლი",
+    "room_2_p": "ნახეთ, როგორ ვამზადებთ თქვენს ყავას.",
+    "room_3_a": "დიდი",
+    "room_3_b": "დარბაზი",
+    "room_3_p": "გრძელი მაგიდები ოჯახისა და მეგობრებისთვის.",
+    "book_bar": "მაგიდის დაჯავშნა",
+    "find_p": "ძველ ბათუმში, მაზნიაშვილის ქუჩაზე ვართ. შემოდით, გათბით.",
+    "pill_book": "მაგიდის დაჯავშნა",
+    "pill_menu": "მენიუ",
+    "row_hours": "სამუშაო საათები",
+    "row_address": "მისამართი",
+    "row_social": "Instagram",
+    "foot_kicker": "ამ ახალ წელს",
+    "foot_out": "შეხვედრამდე",
+    "foot_it": "ქოლგაში",
+    "foot_cta": "მაგიდის დაჯავშნა",
+    "alt_cake": "ალუბლით მორთული ტორტი",
+    "alt_bun": "ალუბლის ფუნთუშა თეფშზე",
+    "alt_latte": "ლატე, რომლის ქაფზეც ნაძვის ხეა გამოსახული",
+    "alt_choco": "ცხელი შოკოლადის ჭიქა მარშმელოუთი",
+    "alt_reindeer": "ირმის ფორმის კრუასანები",
+    "alt_gozinaki": "ნიგვზისა და თაფლის გოზინაყი",
+    "alt_mugs": "კაკაოს ჭიქები ბუხართან",
+    "alt_hero": "კაფის ფანჯარაში ვარსკვლავის ფორმის ნათურები",
+    "alt_cups": "ორი სადღესასწაულო ყავის ჭიქა ნაძვის ხესთან",
+    "brand": "ქოლგა",
+    "page_title": "ქოლგა · კაფე ძველ ბათუმში",
+    "page_description": "ყავა, ნამცხვრები და სადღესასწაულო განათება ძველ ბათუმში.",
+    "language_label": "ენა",
+    "gallery_intro": "შემოდით და ცოტა ხნით შეისვენეთ.",
+    "dish_reindeer": "ირმის ფორმის კრუასანები",
+    "footer_credit": "Concept project · design by Denys Pukach",
+    "stepper_label": "სტუმრები"
+  }
+}
+</script>
+<script>
+const KOLGA_COPY = JSON.parse(document.getElementById('kolga-locales').textContent);
+const PRICES=[[7, 8, 10, 12, 13, 13, 15], [14, 16, 13, 9, 10, 9, 11], [24, 19, 21, 23, 17, 22, 32], [20, 21, 14, 18, 19, 19, 22], [16, 12, 12, 16, 14, 11, 10]];
+const MARK="<svg class=\"mk\" viewBox=\"-104 -92 208 96\" fill=\"currentColor\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M-100.0 0.0C-100.0 -101.3 100.0 -101.3 100.0 0.0Q66.7 -22.0 33.3 0.0Q0.0 -22.0 -33.3 0.0Q-66.7 -22.0 -100.0 0.0Z\"/><path d=\"M-6 -90h12v30h-12Z\"/></svg>";
+const WINTER = true; // Winter mode: set to false after the holidays. ?winter=off previews it.
+const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const root = document.documentElement;
+
+$('#cats').innerHTML = [7,6,7,6,7].map((c, i) => { const n = i + 1; return '<details class="cat"' + (i ? '' : ' open') + '><summary><span data-t="cat_' + n + '"></span><i aria-hidden="true">+</i></summary><div class="cat-reveal"><div><div class="cec"><p class="cec-title" data-t="cat_' + n + '"></p><ul>' + Array.from({length: c}, (_, j) => '<li><b data-t="cat_' + n + '_item_' + (j+1) + '"></b><span>' + PRICES[i][j] + ' ₾</span><small data-t="cat_' + n + '_item_' + (j+1) + '_desc"></small></li>').join('') + '</ul></div></div></div></details>'; }).join('');
+const ROOM_PH = ["<picture><source type=\"image/avif\" srcset=\"assets/clone-v2/r4/room-1-500.avif 500w, assets/clone-v2/r4/room-1-720.avif 720w\" sizes=\"(max-width:760px) 70vw, 460px\"><source type=\"image/webp\" srcset=\"assets/clone-v2/r4/room-1-500.webp 500w, assets/clone-v2/r4/room-1-720.webp 720w\" sizes=\"(max-width:760px) 70vw, 460px\"><img src=\"assets/clone-v2/room-1.jpg\" width=\"720\" height=\"1110\" decoding=\"async\" alt=\"\" loading=\"lazy\" data-ph-id=\"room-1\"></picture>", "<picture><source type=\"image/avif\" srcset=\"assets/clone-v2/r4/room-2-500.avif 500w, assets/clone-v2/r4/room-2-720.avif 720w, assets/clone-v2/r4/room-2-900.avif 900w\" sizes=\"(max-width:760px) 70vw, 460px\"><source type=\"image/webp\" srcset=\"assets/clone-v2/r4/room-2-500.webp 500w, assets/clone-v2/r4/room-2-720.webp 720w, assets/clone-v2/r4/room-2-900.webp 900w\" sizes=\"(max-width:760px) 70vw, 460px\"><img src=\"assets/clone-v2/room-2-f.jpg\" width=\"900\" height=\"1600\" decoding=\"async\" alt=\"\" loading=\"lazy\" data-ph-id=\"room-2\"></picture>", "<picture><source type=\"image/avif\" srcset=\"assets/clone-v2/r4/room-3-500.avif 500w, assets/clone-v2/r4/room-3-720.avif 720w, assets/clone-v2/r4/room-3-1000.avif 1000w\" sizes=\"(max-width:760px) 70vw, 460px\"><source type=\"image/webp\" srcset=\"assets/clone-v2/r4/room-3-500.webp 500w, assets/clone-v2/r4/room-3-720.webp 720w, assets/clone-v2/r4/room-3-1000.webp 1000w\" sizes=\"(max-width:760px) 70vw, 460px\"><img src=\"assets/clone-v2/room-3.jpg\" width=\"1024\" height=\"1024\" decoding=\"async\" alt=\"\" loading=\"lazy\" data-ph-id=\"room-3\"></picture>"];
+$('#strip').innerHTML = [1,2,3].map(i => '<div class="panel"><div class="panel-txt"><h3><em data-t="room_' + i + '_a"></em><span data-t="room_' + i + '_b"></span></h3><div class="panel-oval"><span data-mark></span></div><p class="panel-p" data-t="room_' + i + '_p"></p></div><div class="panel-ph">' + ROOM_PH[i-1] + '</div></div>').join('');
+$('#times').innerHTML = ['10:00','12:00','14:00','16:00','18:00','20:00'].map(t => '<label class="chip"><input type="radio" name="time" value="' + t + '"><span>' + t + '</span></label>').join('');
+$$('[data-mark]').forEach(e => e.innerHTML = MARK);
+
+const languageNav = $('.langs');
+const languageLinks = $$('a[hreflang]', languageNav);
+let copy;
+
+const updateLanguageLinks = () => {
+  languageLinks.forEach(link => {
+    const url = new URL(location.href);
+    url.searchParams.set('lang', link.hreflang);
+    link.href = url.href;
+  });
+};
+
+const applyLanguage = () => {
+  const requested = new URLSearchParams(location.search).get('lang');
+  const language = Object.hasOwn(KOLGA_COPY, requested) ? requested : 'en';
+  copy = KOLGA_COPY[language];
+  root.lang = language;
+  document.title = copy.page_title;
+  $('meta[name="description"]').content = copy.page_description;
+  $$('[data-t]').forEach(e => e.textContent = copy[e.dataset.t] ?? '');
+  $$('[data-aria]').forEach(e => e.setAttribute('aria-label', copy[e.dataset.aria]));
+  $$('[data-ph]').forEach(e => e.placeholder = copy[e.dataset.ph]);
+  $$('[data-alt]').forEach(e => e.alt = copy[e.dataset.alt]);
+  $$('[data-error-keys]').forEach(e => {
+    e.textContent = e.dataset.errorKeys.split(' ').map(key => copy[key]).join(' ');
+  });
+  languageLinks.forEach((link, index) => {
+    if (link.hreflang === language) {
+      link.setAttribute('aria-current', 'page');
+      languageNav.style.setProperty('--lang-index', index);
+    } else {
+      link.removeAttribute('aria-current');
+    }
+  });
+  updateLanguageLinks();
+};
+
+languageNav.addEventListener('click', event => {
+  const link = event.target.closest('a[hreflang]');
+  if (!link || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+  event.preventDefault();
+  if (link.hreflang === root.lang) return;
+  history.pushState(null, '', link.href);
+  applyLanguage();
+});
+addEventListener('popstate', applyLanguage);
+addEventListener('hashchange', updateLanguageLinks);
+applyLanguage();
+requestAnimationFrame(() => requestAnimationFrame(() => languageNav.classList.add('is-ready')));
+
+const calm = matchMedia('(prefers-reduced-motion: reduce)');
+const motionStyles = getComputedStyle(root);
+const token = name => parseFloat(motionStyles.getPropertyValue(name));
+const uiEase = motionStyles.getPropertyValue('--ease-soft').trim();
+const openDuration = token('--t-open');
+const stagger = token('--stagger');
+const uiAnimations = new WeakMap();
+
+const animateUI = (element, keyframes, duration, done) => {
+  uiAnimations.get(element)?.cancel();
+  if (calm.matches) {
+    done?.();
+    return;
+  }
+  const animation = element.animate(keyframes, {duration, easing: uiEase});
+  uiAnimations.set(element, animation);
+  animation.onfinish = () => {
+    uiAnimations.delete(element);
+    done?.();
+  };
+};
+
+const reveal = (element, open, fromBelow = false) => {
+  if (open === !(element.hidden || element.inert)) return;
+  const css = getComputedStyle(element);
+  const from = element.hidden ? {opacity: 0, translate: fromBelow ? '0 10px' : '0 -12px'}
+    : {opacity: css.opacity, translate: css.translate};
+  element.hidden = false;
+  element.inert = !open;
+  const to = open ? {opacity: 1, translate: '0 0'} : {opacity: 0, translate: fromBelow ? '0 10px' : '0 -12px'};
+  animateUI(element, [from, to], openDuration, () => { element.hidden = !open; });
+};
+
+const burger = $('.burger'), drawer = $('#drawer');
+const setDrawer = open => {
+  burger.setAttribute('aria-expanded', open);
+  if (open === !(drawer.hidden || drawer.inert)) return;
+  const links = $$('a', drawer);
+  const opacity = drawer.hidden ? 0 : getComputedStyle(drawer).opacity;
+  const offsets = links.map(link => ({opacity: drawer.hidden ? 0 : getComputedStyle(link).opacity,
+    translate: drawer.hidden ? '0 12px' : getComputedStyle(link).translate}));
+  drawer.hidden = false;
+  drawer.inert = !open;
+  animateUI(drawer, [{opacity,translate:open ? '0 -12px' : '0 0'},{opacity:open ? 1 : 0,translate:open ? '0 0' : '0 -12px'}],
+    openDuration + (open ? 0 : stagger * (links.length - 1)), () => { drawer.hidden = !open; });
+  links.forEach((link,index) => {
+    uiAnimations.get(link)?.cancel();
+    if (calm.matches) return;
+    const delay = stagger * (open ? index : links.length - 1 - index);
+    const animation = link.animate([offsets[index],{opacity:open ? 1 : 0,translate:open ? '0 0' : '0 12px'}],
+      {duration:openDuration,delay,easing:uiEase,fill:'both'});
+    uiAnimations.set(link,animation);
+    animation.onfinish = () => { if (open) animation.cancel(); };
+  });
+};
+burger.addEventListener('click', () => setDrawer(burger.getAttribute('aria-expanded') !== 'true'));
+drawer.addEventListener('click', e => {
+  if (e.target.closest('a')) {
+    burger.focus({preventScroll: true});
+    setDrawer(false);
+  }
+});
+addEventListener('keydown', e => {
+  if (e.key === 'Escape' && burger.getAttribute('aria-expanded') === 'true') {
+    burger.focus({preventScroll: true});
+    setDrawer(false);
+  }
+});
+
+let lenis;
+
+const syncScrollMotion = () => {
+  if (calm.matches) {
+    lenis?.destroy();
+    lenis = undefined;
+  } else if (!lenis && window.Lenis) {
+    lenis = new window.Lenis({lerp: .1, anchors: true, autoRaf: true});
+  }
+};
+
+calm.addEventListener('change', syncScrollMotion);
+syncScrollMotion();
+
+/* The room strip eases after Lenis updates the page scroll. */
+const room = $('#room'), strip = $('#strip'), pinEl = $('.room-pin');
+let roomVisible = false, pin = 0, travel = 0, position = 0, frame = 0, lastFrame = 0;
+
+const paintRoom = () => { strip.style.transform = 'translate3d(' + -position + 'px,0,0)'; };
+const roomTarget = () => {
+  const scroll = -room.getBoundingClientRect().top;
+  return travel * Math.min(1, Math.max(0, (scroll / pin - .03) / .9));
+};
+
+const drawRoom = now => {
+  frame = 0;
+  const elapsed = Math.min(64, lastFrame ? now - lastFrame : 16);
+  const target = roomTarget();
+  position += (target - position) * (1 - Math.exp(-elapsed / 70));
+  if (Math.abs(target - position) <= travel * .0004) position = target;
+  paintRoom();
+  lastFrame = position === target ? 0 : now;
+  if (lastFrame) frame = requestAnimationFrame(drawRoom);
+};
+
+const queueRoom = () => {
+  if (roomVisible && pin > 0 && !calm.matches && !frame) frame = requestAnimationFrame(drawRoom);
+};
+
+const syncRoom = () => {
+  cancelAnimationFrame(frame);
+  frame = lastFrame = 0;
+  pin = Math.max(0, room.offsetHeight - pinEl.offsetHeight);
+  travel = Math.max(0, strip.offsetWidth - pinEl.offsetWidth);
+  if (calm.matches || !pin) {
+    strip.style.removeProperty('transform');
+    return;
+  }
+  position = roomTarget();
+  paintRoom();
+};
+
+new IntersectionObserver(([entry]) => {
+  roomVisible = entry.isIntersecting;
+  if (roomVisible) addEventListener('scroll', queueRoom, {passive: true});
+  else removeEventListener('scroll', queueRoom);
+  syncRoom();
+}, {rootMargin: '25% 0px'}).observe(room);
+addEventListener('resize', syncRoom);
+calm.addEventListener('change', syncRoom);
+syncRoom();
+
+/* Winter mode */
+(() => {
+  const html = document.documentElement;
+  if (!WINTER || new URLSearchParams(location.search).get('winter') === 'off') { html.dataset.winter = 'off'; return; }
+  // bulbs live in three stacked SVG layers: only the layers' opacity animates, so the browser composites instead of repainting
+  const string = el => {
+    const w = el.clientWidth, spans = Math.max(2, Math.round(w / 240)), step = w / spans, L = ['', '', ''];
+    let d = 'M0 4';
+    for (let k = 0; k < spans; k++) {
+      d += ' Q' + (k * step + step / 2) + ' 40 ' + ((k + 1) * step) + ' 4';
+      for (let q = 1; q <= 5; q++) {
+        const u = q / 6, x = (k * step + u * step).toFixed(1), y = (9 + 72 * u * (1 - u)).toFixed(1), n = k * 5 + q, c = n % 3 ? 'gold' : 'cherry';
+        L[n * 7 % 3] += '<circle cx="' + x + '" cy="' + y + '" r="11" fill="url(#halo-' + c + ')"/><ellipse class="' + c + '" cx="' + x + '" cy="' + y + '" rx="3.2" ry="5"/>';
+      }
+    }
+    const g = (id, rgb) => '<radialGradient id="halo-' + id + '"><stop offset="0" stop-color="rgb(' + rgb + ')" stop-opacity=".75"/><stop offset="1" stop-color="rgb(' + rgb + ')" stop-opacity="0"/></radialGradient>';
+    const svg = (cls, body) => '<svg class="' + cls + '" viewBox="0 0 ' + w + ' 46">' + body + '</svg>';
+    el.innerHTML = svg('wires', '<defs>' + g('gold', '255 196 90') + g('cherry', '224 56 79') + '</defs><path class="wire" d="' + d + '"/>') + L.map(b => svg('bulbs', b)).join('');
+  };
+  const strings = () => $$('[data-garland]').forEach(string);
+  strings(); let rt, lw = innerWidth; addEventListener('resize', () => { if (innerWidth === lw) return; lw = innerWidth; clearTimeout(rt); rt = setTimeout(strings, 150); });
+  // garlands and the spinning badge animate only while on screen
+  const live = new IntersectionObserver(es => es.forEach(e => e.target.classList.toggle('live', e.isIntersecting)));
+  $$('[data-garland], .spin').forEach(e => live.observe(e));
+  if (calm.matches) return;
+  // As in the pre-R4 room, keep the slide panels clear of snow.
+  const hosts = [$('.hero-card'), $('.foot')];
+  const layers = hosts.map(host => {
+    const c = document.createElement('canvas'); c.className = 'snow'; c.setAttribute('aria-hidden', 'true'); host.appendChild(c);
+    const g = c.getContext('2d'); let W = 0, H = 0, F = [], id = 0, prev = 0, seen = false;
+    const size = () => {
+      const r = Math.min(1.5, devicePixelRatio || 1); W = host.clientWidth; H = host.clientHeight;
+      c.width = W * r; c.height = H * r; g.setTransform(r, 0, 0, r, 0, 0);
+      F = Array.from({length: W < 700 ? 18 : 50}, () => ({x: Math.random() * W, y: Math.random() * H, s: 1.4 + Math.random() * 3, a: .35 + Math.random() * .55, v: 12 + Math.random() * 22, p: Math.random() * 6.28}));
+    };
+    const tick = now => {
+      if (prev && now - prev < 32) {
+        id = requestAnimationFrame(tick);
+        return;
+      }
+      const dt = Math.min(.05, (now - (prev || now)) / 1000); prev = now;
+      g.clearRect(0, 0, W, H);
+      for (const f of F) {
+        f.y += f.v * dt; f.p += dt * .7;
+        if (f.y > H + 6) { f.y = -6; f.x = Math.random() * W; }
+        g.beginPath(); g.arc(f.x + Math.sin(f.p) * 14, f.y, f.s, 0, 6.2832);
+        g.fillStyle = 'rgba(255,255,255,' + f.a + ')'; g.fill();
+      }
+      id = requestAnimationFrame(tick);
+    };
+    const run = () => {
+      const on = seen && !document.hidden;
+      if (on && !id) { prev = 0; id = requestAnimationFrame(tick); }
+      if (!on && id) { cancelAnimationFrame(id); id = 0; }
+    };
+    new ResizeObserver(() => { if (host.clientWidth !== W || Math.abs(host.clientHeight - H) > 120) size(); }).observe(host);
+    new IntersectionObserver(([e]) => { seen = e.isIntersecting; run(); }, {rootMargin: '-1px'}).observe(host);
+    size();
+    return run;
+  });
+  document.addEventListener('visibilitychange', () => layers.forEach(run => run()));
+})();
+
+const categories = $$('.cat');
+const categoryTimers = new WeakMap();
+const setCategory = (category, open) => {
+  const summary = $('summary', category);
+  const panel = $('.cat-reveal', category);
+  clearTimeout(categoryTimers.get(category));
+  if (open && !category.open) {
+    category.open = true;
+    void panel.offsetHeight;
+  }
+  category.dataset.expanded = String(open);
+  summary.setAttribute('aria-expanded', open);
+  panel.inert = !open;
+  const finish = () => {
+    category.open = open;
+    lenis?.resize();
+    if (open && summary.getBoundingClientRect().top < 0) {
+      if (lenis) lenis.scrollTo(summary, {offset: -16, duration: .5});
+      else summary.scrollIntoView({block: 'start'});
+    }
+  };
+  if (calm.matches) finish();
+  else categoryTimers.set(category,setTimeout(finish,openDuration));
+};
+categories.forEach(category => {
+  const summary = $('summary', category);
+  category.dataset.expanded = String(category.open);
+  summary.setAttribute('aria-expanded', category.open);
+  summary.addEventListener('click', event => {
+    event.preventDefault();
+    const open = summary.getAttribute('aria-expanded') !== 'true';
+    if (open) categories.filter(other => other !== category && $('summary', other).getAttribute('aria-expanded') === 'true')
+      .forEach(other => setCategory(other, false));
+    setCategory(category, open);
+  });
+});
+
+/* booking, demo only */
+const f1 = $('[data-step="1"]'), f2 = $('[data-step="2"]'), ok = $('.thanks'), date = $('.date');
+const pad = n => String(n).padStart(2, '0');
+const now = new Date(), today = now.getFullYear() + '-' + pad(now.getMonth() + 1) + '-' + pad(now.getDate());
+date.min = today; date.value = today;
+const sync = () => {
+  const k = f1.elements.date.value;
+  reveal(date, k === 'pick');
+  const isToday = k === 'today' || (k === 'pick' && date.value === today), mins = now.getHours() * 60 + now.getMinutes();
+  $$('input[name=time]').forEach(i => { i.disabled = isToday && parseInt(i.value) * 60 <= mins; if (i.disabled) i.checked = false; });
+};
+if (now.getHours() >= 20) f1.elements.date.value = 'tomorrow';
+sync();
+const guestInput = f1.elements.guests;
+const guestCount = $('#guest-count');
+const guestButtons = $$('[data-guest]');
+const updateGuests = (count, direction = 0) => {
+  guestInput.value = count;
+  guestCount.textContent = count;
+  guestButtons[0].disabled = count <= 1;
+  guestButtons[1].disabled = count >= 8;
+  if (direction) animateUI(guestCount,[{translate:'0 ' + (direction * 13) + 'px',opacity:0},{translate:'0 0',opacity:1}],300);
+};
+guestButtons.forEach(button => button.addEventListener('click',() => {
+  const direction = Number(button.dataset.guest);
+  updateGuests(Number(guestInput.value) + direction,direction);
+}));
+updateGuests(2);
+let activeStep = f1;
+const show = el => {
+  if (el === activeStep) return;
+  const old = activeStep;
+  activeStep = el;
+  const direction = el === f1 ? -1 : 1;
+  [f1, f2, ok].forEach(x => {
+    uiAnimations.get(x)?.cancel();
+    x.hidden = x !== el && x !== old;
+    x.inert = x !== el;
+    x.classList.toggle('step-leaving',x === old);
+  });
+  $$('.err').forEach(e => e.hidden = true);
+  animateUI(old,[{opacity:1,translate:'0 0'},{opacity:0,translate:(-direction * 28) + 'px 0'}],openDuration,() => {
+    old.hidden = true;
+    old.classList.remove('step-leaving');
+  });
+  animateUI(el,[{opacity:0,translate:(direction * 28) + 'px 0'},{opacity:1,translate:'0 0'}],openDuration);
+};
+
+f1.addEventListener('change', e => { if (e.target.name === 'time') f1.querySelector('.err').hidden = true; else if (e.target.name !== 'guests') sync(); });
+f1.addEventListener('submit', e => {
+  e.preventDefault(); sync();
+  if (!f1.elements.time.value) { f1.querySelector('.err').hidden = false; return; }
+  show(f2); f2.elements.name.focus({preventScroll: true});
+});
+$('.back').addEventListener('click', () => show(f1));
+f2.addEventListener('submit', e => {
+  e.preventDefault();
+  const bad = ['name', 'contact'].filter(n => { const i = f2.elements[n], empty = !i.value.trim(); i.setAttribute('aria-invalid', empty); return empty; });
+  const err = f2.querySelector('.err');
+  if (bad.length) {
+    const keys = bad.map(name => 'error_' + name);
+    err.dataset.errorKeys = keys.join(' ');
+    err.textContent = keys.map(key => copy[key]).join(' ');
+    err.hidden = false;
+    f2.elements[bad[0]].focus();
+    return;
+  }
+  delete err.dataset.errorKeys;
+  // The demo has no backend and discards the viewer’s input.
+  f2.reset();
+  for (const field of ['name', 'contact']) f2.elements[field].removeAttribute('aria-invalid');
+  if (!calm.matches) {
+    const origin = e.submitter || $('.go', f2);
+    const r = origin.getBoundingClientRect();
+    for (const [x,y] of [[-48,-36],[-24,-54],[0,-42],[26,-58],[49,-31]]) {
+      const flake = document.createElement('span');
+      flake.className = 'booking-flake';
+      flake.setAttribute('aria-hidden','true');
+      flake.textContent = '❄';
+      flake.style.left = r.x + r.width / 2 + 'px';
+      flake.style.top = r.y + r.height / 2 + 'px';
+      document.body.append(flake);
+      animateUI(flake,[{opacity:1,transform:'translate(0,0) scale(.5)'},{opacity:0,transform:'translate(' + x + 'px,' + y + 'px) scale(1.1)'}],700,() => flake.remove());
+    }
+  }
+  show(ok);
+  ok.focus({preventScroll: true});
+});
+$('[data-again]').addEventListener('click', () => { f1.reset(); f2.reset(); updateGuests(2); date.value = today; if (now.getHours() >= 20) f1.elements.date.value = 'tomorrow'; sync(); show(f1); });
+const bt = $('.bar-toggle'), bb = $('#bar-body');
+const setBooking = open => {
+  bt.setAttribute('aria-expanded', open);
+  reveal(bb, open, true);
+  lenis?.resize();
+};
+bt.addEventListener('click', () => setBooking(bt.getAttribute('aria-expanded') !== 'true'));
+$$('[data-book]').forEach(a => a.addEventListener('click', () => setBooking(true)));
+</script>
+<script src="motion.js"></script>
+</body>
+</html>

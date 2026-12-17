@@ -1,0 +1,17 @@
+.DS_Store
+node_modules/
+*.zip
+*.raw
+*.dng
+*.cr2
+*.cr3
+*.nef
+*.arw
+raw-photos/
+source-photos/
+pinterest/
+commercial-fonts/
+.env
+.env.*
+*.pem
+*.key
